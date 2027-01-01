@@ -15,13 +15,13 @@ table<string,asset> TITAN_ID = {	// the key only can use type string, its sucks
 	v7 = $"models/titans/medium/titan_medium_vanguard.mdl"
 
 	/*
-	离子
-	烈焰
-	北极星
-	浪人
-	强力
-	军团
-	帝王
+	Ion
+	Scorch
+	Northstar
+	Ronin
+	Tone
+	Legion
+	Monarch
 	*/
 
 	// modify titan //

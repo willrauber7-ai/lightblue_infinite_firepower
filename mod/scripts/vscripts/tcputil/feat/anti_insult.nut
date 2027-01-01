@@ -11,7 +11,7 @@ void function AntiInsult_Init()
 {
 	RegisterSignal( "NewDuckCheck" )
 	RegisterSignal( "FuckUpPlayer" )
-	RegisterWeaponDamageSource( "anti_insult", "喜歡蹲起" )
+	RegisterWeaponDamageSource( "anti_insult", "Teabagging" )
 
 	AddCallback_OnPlayerKilled( OnPlayerKilled )
 	AddCallback_OnClientConnected( OnClientConnected )

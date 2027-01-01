@@ -14,10 +14,10 @@ global function OnWeaponAttemptOffhandSwitch_titanweapon_dumbfire_rockets
 void function MpTitanWeaponDumbfireRocket_Init()
 {
 	// stun impact
-	RegisterWeaponDamageSource( "mp_titanweapon_stun_impact", "電漿爆破彈" )
+	RegisterWeaponDamageSource( "mp_titanweapon_stun_impact", "Plasma Burst" )
     AddDamageCallbackSourceID( eDamageSourceId.mp_titanweapon_stun_impact, ImpactStun_OnDamagedTarget )
 	// charge ball
-	RegisterWeaponDamageSource( "mp_titanweapon_charge_ball", "球狀閃電" )
+	RegisterWeaponDamageSource( "mp_titanweapon_charge_ball", "Ball Lightning" )
 	AddDamageCallbackSourceID( eDamageSourceId.mp_titanweapon_dumbfire_rockets, DumbfireRocket_OnDamagedTarget )
     AddDamageCallbackSourceID( eDamageSourceId.mp_titanweapon_charge_ball, ChargeBall_OnDamagedTarget )
 	RegisterBallLightningDamage( eDamageSourceId.mp_titanweapon_charge_ball ) // doing check in stun laser damagesourceID

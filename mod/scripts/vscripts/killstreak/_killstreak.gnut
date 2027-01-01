@@ -156,7 +156,7 @@ void function RestoreKillStreak( entity player )
 		}
 	}
 
-	player.s.KillStreak <- 0	//重置玩家的一命击杀数
+	player.s.KillStreak <- 0	// EN: Reset the player's current-life kill count. | PT-BR: Reinicia a contagem de abates do jogador na vida atual.
 	player.s.KillStreakNoNPC <- 0
 }
 
@@ -167,9 +167,9 @@ void function DelayAnnouncement( entity player, int style )
 
 	wait 0.5
 	if( style == 0 )
-		RUIQueue_NSSendAnnouncementMessageToPlayer( player, "有連殺獎勵未使用！", "鐵馭狀態下按 泰坦輔助技能鍵（默認為G） 打開菜單！", < 50, 50, 225 >, 255, 5 )
+		RUIQueue_NSSendAnnouncementMessageToPlayer( player, LB_IFP_Translate( player, "Unused killstreak reward!", "Recompensa por sequência de abates não utilizada!" ), LB_IFP_Translate( player, "While a Pilot, press Titan Utility (default: G) to open the menu!", "Como Piloto, pressione a habilidade auxiliar do Titã (padrão: G) para abrir o menu!" ), < 50, 50, 225 >, 255, 5 )
 	if( style == 1 )
-		RUIQueue_NSSendAnnouncementMessageToPlayer( player, "折疊時空武器已就緒", "鐵馭狀態下按 泰坦輔助技能鍵（默認為G） 打開菜單！", < 225, 50, 60 >, 255, 6 )
+		RUIQueue_NSSendAnnouncementMessageToPlayer( player, LB_IFP_Translate( player, "Fold Weapon ready", "Arma de Dobra pronta" ), LB_IFP_Translate( player, "While a Pilot, press Titan Utility (default: G) to open the menu!", "Como Piloto, pressione a habilidade auxiliar do Titã (padrão: G) para abrir o menu!" ), < 225, 50, 60 >, 255, 6 )
 }
 
 void function RandomKillStreak_MsgShared( entity player )
@@ -179,7 +179,7 @@ void function RandomKillStreak_MsgShared( entity player )
 	WaitFrame()
 	while( player.GetParent() )
 		WaitFrame()
-	RUIQueue_NSSendAnnouncementMessageToPlayer( player, "在上一對局成功撤離，給予隨機連殺獎勵！", "鐵馭狀態下按 泰坦輔助技能鍵（默認為G） 打開菜單！", < 50, 50, 225 >, 255, 5 )
+	RUIQueue_NSSendAnnouncementMessageToPlayer( player, LB_IFP_Translate( player, "You evacuated successfully last match. Random killstreak reward granted!", "Você evacuou com sucesso na última partida. Recompensa aleatória por sequência de abates concedida!" ), LB_IFP_Translate( player, "While a Pilot, press Titan Utility (default: G) to open the menu!", "Como Piloto, pressione a habilidade auxiliar do Titã (padrão: G) para abrir o menu!" ), < 50, 50, 225 >, 255, 5 )
 }
 
 void function OnPlayerKilled( entity victim, entity attacker, var damageInfo )
@@ -211,22 +211,22 @@ void function OnPlayerKilled( entity victim, entity attacker, var damageInfo )
 	if( attacker.s.TotalKills % file.nukeTitan == 0 )
 	{
 		attacker.s.NukeTitan += 1
-		RUIQueue_NSSendAnnouncementMessageToPlayer( attacker, "獲得核武泰坦！", "鐵馭狀態下按 泰坦輔助技能鍵（默認為G） 打開菜單！", < 255, 0, 0 >, 255, 5 )
+		RUIQueue_NSSendAnnouncementMessageToPlayer( attacker, LB_IFP_Translate( attacker, "Nuclear Titan acquired!", "Titã Nuclear obtido!" ), LB_IFP_Translate( attacker, "While a Pilot, press Titan Utility (default: G) to open the menu!", "Como Piloto, pressione a habilidade auxiliar do Titã (padrão: G) para abrir o menu!" ), < 255, 0, 0 >, 255, 5 )
 	}
 	if( attacker.s.TotalKills % file.cruiseMissile == 0 )
 	{
 		attacker.s.CruiseMissile += 1
-		RUIQueue_NSSendAnnouncementMessageToPlayer( attacker, "獲得巡飛彈！", "鐵馭狀態下按 泰坦輔助技能鍵（默認為G） 打開菜單！", < 255, 0, 0 >, 255, 5 )
+		RUIQueue_NSSendAnnouncementMessageToPlayer( attacker, LB_IFP_Translate( attacker, "Cruise Missile acquired!", "Míssil de cruzeiro obtido!" ), LB_IFP_Translate( attacker, "While a Pilot, press Titan Utility (default: G) to open the menu!", "Como Piloto, pressione a habilidade auxiliar do Titã (padrão: G) para abrir o menu!" ), < 255, 0, 0 >, 255, 5 )
 	}
 	if( attacker.s.KillStreak == file.scp018 )	// player only can get one time SCP-018 in once respawn
 	{
 		attacker.s.SCP018 += 1
-		RUIQueue_NSSendAnnouncementMessageToPlayer( attacker, "獲得彈力球！", "鐵馭狀態下按 泰坦輔助技能鍵（默認為G） 打開菜單！", < 255, 0, 0 >, 255, 5 )
+		RUIQueue_NSSendAnnouncementMessageToPlayer( attacker, LB_IFP_Translate( attacker, "Bouncy Ball acquired!", "Bola saltitante obtida!" ), LB_IFP_Translate( attacker, "While a Pilot, press Titan Utility (default: G) to open the menu!", "Como Piloto, pressione a habilidade auxiliar do Titã (padrão: G) para abrir o menu!" ), < 255, 0, 0 >, 255, 5 )
 	}
 	if( attacker.s.KillStreak == file.orbitalStrike )	// player only can get one time OrbitalStrike in once respawn
 	{
 		attacker.s.OrbitalStrike += 1
-		RUIQueue_NSSendAnnouncementMessageToPlayer( attacker, "獲得軌道打擊！", "鐵馭狀態下按 泰坦輔助技能鍵（默認為G） 打開菜單！", < 255, 0, 0 >, 255, 5 )
+		RUIQueue_NSSendAnnouncementMessageToPlayer( attacker, LB_IFP_Translate( attacker, "Orbital Strike acquired!", "Ataque orbital obtido!" ), LB_IFP_Translate( attacker, "While a Pilot, press Titan Utility (default: G) to open the menu!", "Como Piloto, pressione a habilidade auxiliar do Titã (padrão: G) para abrir o menu!" ), < 255, 0, 0 >, 255, 5 )
 	}
 	if( attacker.s.KillStreak == file.vtol )
 	{
@@ -235,7 +235,7 @@ void function OnPlayerKilled( entity victim, entity attacker, var damageInfo )
 	if( attacker.s.KillStreakNoNPC == file.nuclearBomb )
 	{
 		attacker.s.HaveNuclearBomb <- true
-		RUIQueue_NSSendAnnouncementMessageToPlayer( attacker, "折疊時空武器已就緒", "鐵馭狀態下按 泰坦輔助技能鍵（默認為G） 打開菜單！", < 255, 0, 0 >, 255, 6 )
+		RUIQueue_NSSendAnnouncementMessageToPlayer( attacker, LB_IFP_Translate( attacker, "Fold Weapon ready", "Arma de Dobra pronta" ), LB_IFP_Translate( attacker, "While a Pilot, press Titan Utility (default: G) to open the menu!", "Como Piloto, pressione a habilidade auxiliar do Titã (padrão: G) para abrir o menu!" ), < 255, 0, 0 >, 255, 6 )
 	}
 }
 
@@ -247,5 +247,5 @@ void function GameStateEnter_Postmatch()
 void function GiveRandomKillStreakInNextMatch( entity player )
 {
 	RandomKillStreakPlayers.append( player.GetUID() )
-	RUIQueue_NSSendAnnouncementMessageToPlayer( player, "成功撤離！將在下一對局給予隨機連殺獎勵", "", < 50, 50, 225 >, 255, 5 )
+	RUIQueue_NSSendAnnouncementMessageToPlayer( player, LB_IFP_Translate( player, "Evacuation successful! A random killstreak reward will be granted next match", "Evacuação bem-sucedida! Uma recompensa aleatória será concedida na próxima partida" ), "", < 50, 50, 225 >, 255, 5 )
 }

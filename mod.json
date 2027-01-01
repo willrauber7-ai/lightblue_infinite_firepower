@@ -1,7 +1,15 @@
 {
+	"Localisation": ["resource/lb_ifp_localisation_%language%.txt"],
 	"Name": "ifp-base-package",
 	"LoadPriority": 100,
 	"Scripts": [
+		{
+		    "Path": "sh_lb_ifp_locale.gnut",
+		    "RunOn": "( CLIENT || SERVER ) && MP",
+		    "ClientCallback": { "After": "LB_IFP_Locale_Init" },
+		    "ServerCallback": { "After": "LB_IFP_Locale_Init" }
+		},
+
 
 		// custom loaded inits //
 		{

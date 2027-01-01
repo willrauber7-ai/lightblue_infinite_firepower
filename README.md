@@ -1,45 +1,49 @@
+<!-- Localized from the original LightBlueCube documentation; source and history preserved. -->
 
-关于此模组的介绍详见[这里](https://lightbluecube.github.io/ifpdocs/)
+# English
 
-## 如果你是开发者请看以下信息
 
-modify泰坦武器在/weapons
+For an introduction to this mod, see [here](https://lightbluecube.github.io/ifpdocs/).
 
-modify铁驭武器在/modify_weapons
+## Information for developers
 
-泰坦替换和铁驭替换在/modify
+Modified Titan weapons are in /weapons.
 
-连杀奖励在/killstreak，GUI也在里面
+Modified Pilot weapons are in /modify_weapons.
 
-常用插件在/tcputil，有些插件有前置，大部分前置在/tcputil/shared
+Titan and Pilot replacements are in /modify.
 
-> <strong><font color="#dc3545">注意！</font></strong>在某些文件中定义了一些global struct或者global var，请保证定义这些东西的文件在json中的顺序要比使用这些东西的文件要靠前，否则编译器会报错undefined
+Killstreak rewards and their GUI are in /killstreak.
 
-在tcp_loadedinits.gnut内配置要开启的功能，默认全开
+Common plugins are in /tcputil. Some have dependencies; most dependencies are in /tcputil/shared.
 
-## 这个模组的拓展和插件
+> <strong><font color="#dc3545">Warning!</font></strong> Some files define global structs or global variables. These definitions must appear before the files that use them in the JSON load order; otherwise the compiler will report undefined.
+
+Configure which features to enable in tcp_loadedinits.gnut. All are enabled by default.
+
+## Extensions and plugins for this mod
 
 https://github.com/LightBlueCube/ifp-tempfix
 
-用于让nessie-tempfix和ifp一起运行而不是爆炸螺旋起飞，请使用下方的nessie-tempfix
+Allows nessie-tempfix and IFP to run together without crashing. Please use the nessie-tempfix linked below.
 
-需要前置：
+Requirements:
 
 https://github.com/LightBlueCube/MixedGame/tree/nessie-tempfix
 
 https://github.com/LightBlueCube/Infinite-Firepower
 
-冲突：
+Conflicts:
 
 https://github.com/LightBlueCube/ifp-fdpack
-	
-----                              
+
+----
 
 https://github.com/LightBlueCube/ifp-rotation
 
-主要用于给其他冤种玩的PVP 5v5游戏模式，虽然也没多少人玩，我觉得挺好玩的
+A PvP 5v5 game mode, mainly made for other poor souls to play. Few play it, but I think it's pretty fun.
 
-需要前置：
+Requirements:
 
 https://github.com/LightBlueCube/ifp-tempfix
 
@@ -48,7 +52,7 @@ https://github.com/LightBlueCube/MixedGame/tree/nessie-tempfix
 https://github.com/LightBlueCube/Infinite-Firepower
 
 
-冲突：
+Conflicts:
 
 https://github.com/LightBlueCube/ifp-stable
 
@@ -58,13 +62,13 @@ https://github.com/LightBlueCube/ifp-fdpack
 
 https://github.com/LightBlueCube/ifp-stable
 
-已经废弃掉的最初的PVP游戏模式，基本上只是一个能让ifp能用的超级简单玩法包，好处是服务器会很稳定
+The original PvP game mode, now abandoned. Basically a very simple gameplay pack that allows IFP to work, with the advantage of server stability.
 
-需要前置：
+Requirements:
 
 https://github.com/LightBlueCube/Infinite-Firepower
 
-冲突：
+Conflicts:
 
 https://github.com/LightBlueCube/ifp-rotation
 
@@ -74,16 +78,114 @@ https://github.com/LightBlueCube/ifp-fdpack
 
 https://github.com/LightBlueCube/ifp-fdpack
 
-为边境防御增加了ifp的东西，以及包含一个ifp泰坦的神盾升级拓展，由于破坏性改动过多，不能和其他任何拓展一起使用
+Adds IFP features to Frontier Defense and extends Aegis upgrades for IFP Titans. It cannot be used with any other extension because it makes too many breaking changes.
 
-需要前置：
+Requirements:
 
 https://github.com/LightBlueCube/Northstar.FD
 
 https://github.com/LightBlueCube/Infinite-Firepower
 
 
-冲突：
+Conflicts:
+
+https://github.com/LightBlueCube/ifp-rotation
+
+https://github.com/LightBlueCube/ifp-stable
+
+https://github.com/LightBlueCube/ifp-tempfix
+
+https://github.com/LightBlueCube/MixedGame/tree/nessie-tempfix
+
+
+# Português (Brasil)
+
+
+Para uma introdução a este mod, consulte [aqui](https://lightbluecube.github.io/ifpdocs/).
+
+## Informações para desenvolvedores
+
+As armas modificadas dos Titãs estão em /weapons.
+
+As armas modificadas dos Pilotos estão em /modify_weapons.
+
+As substituições de Titãs e Pilotos estão em /modify.
+
+As recompensas por sequência de abates e sua interface estão em /killstreak.
+
+Os plugins comuns estão em /tcputil. Alguns têm dependências; a maioria delas está em /tcputil/shared.
+
+> <strong><font color="#dc3545">Atenção!</font></strong> Alguns arquivos definem structs ou variáveis globais. As definições devem aparecer antes dos arquivos que as usam na ordem de carregamento do JSON; caso contrário, o compilador reportará undefined.
+
+Configure quais recursos ativar em tcp_loadedinits.gnut. Todos estão habilitados por padrão.
+
+## Extensões e plugins deste mod
+
+https://github.com/LightBlueCube/ifp-tempfix
+
+Permite que nessie-tempfix e IFP funcionem juntos sem travar. Use o nessie-tempfix indicado abaixo.
+
+Dependências:
+
+https://github.com/LightBlueCube/MixedGame/tree/nessie-tempfix
+
+https://github.com/LightBlueCube/Infinite-Firepower
+
+Conflitos:
+
+https://github.com/LightBlueCube/ifp-fdpack
+
+----
+
+https://github.com/LightBlueCube/ifp-rotation
+
+Modo de jogo PvP 5v5, feito principalmente para outros pobres coitados jogarem. Pouca gente joga, mas acho bem divertido.
+
+Dependências:
+
+https://github.com/LightBlueCube/ifp-tempfix
+
+https://github.com/LightBlueCube/MixedGame/tree/nessie-tempfix
+
+https://github.com/LightBlueCube/Infinite-Firepower
+
+
+Conflitos:
+
+https://github.com/LightBlueCube/ifp-stable
+
+https://github.com/LightBlueCube/ifp-fdpack
+
+----
+
+https://github.com/LightBlueCube/ifp-stable
+
+O modo de jogo PvP original, agora abandonado. Basicamente, um pacote de jogabilidade muito simples que permite o funcionamento do IFP, com a vantagem da estabilidade do servidor.
+
+Dependências:
+
+https://github.com/LightBlueCube/Infinite-Firepower
+
+Conflitos:
+
+https://github.com/LightBlueCube/ifp-rotation
+
+https://github.com/LightBlueCube/ifp-fdpack
+
+----
+
+https://github.com/LightBlueCube/ifp-fdpack
+
+Adiciona recursos do IFP à Defesa da Fronteira e amplia as melhorias Aegis para os Titãs do IFP. Não pode ser usado junto com outras extensões porque faz diversas alterações incompatíveis.
+
+Dependências:
+
+https://github.com/LightBlueCube/Northstar.FD
+
+https://github.com/LightBlueCube/Infinite-Firepower
+
+
+Conflitos:
 
 https://github.com/LightBlueCube/ifp-rotation
 

@@ -81,7 +81,7 @@ void function OnPlayerFinalDamaged( entity victim, var damageInfo )
 				// cut down gui and show damaged infomation
 				victim.Signal( "SendingNewGUI" )
 				victim.s.GUIClose = true
-				SendHudMessageWithPriority( victim, 93, "护盾损坏\n0/"+ total, -1, -0.4, < 255, 0, 0 >, < 0, 1.0, 1.0 > )
+				SendHudMessageWithPriority( victim, 93, LB_IFP_Translate( victim, "Shield broken\n0/", "Escudo destruído\n0/" )+ total, -1, -0.4, < 255, 0, 0 >, < 0, 1.0, 1.0 > )
 			}
 		}
 		return
@@ -98,7 +98,7 @@ void function OnPlayerFinalDamaged( entity victim, var damageInfo )
 		// cut down gui and show damaged infomation
 		victim.Signal( "SendingNewGUI" )
 		victim.s.GUIClose = true
-		SendHudMessageWithPriority( victim, 93, "护盾受击\n"+ afterHealth +"/"+ total, -1, -0.4, < 255, int( GraphCapped( afterHealth, total, 0, 255, 0 ) ), 0 >, < 0, 1.0, 1.0 > )
+		SendHudMessageWithPriority( victim, 93, LB_IFP_Translate( victim, "Shield hit\n", "Escudo atingido\n" )+ afterHealth +"/"+ total, -1, -0.4, < 255, int( GraphCapped( afterHealth, total, 0, 255, 0 ) ), 0 >, < 0, 1.0, 1.0 > )
 	}
 }
 
@@ -149,7 +149,7 @@ void function TryUseShieldBattery( entity player )
 		}
 
 		if( isKillstreak )
-			SendHudMessageWithPriority( player, 93, "不能使用标记电池回充护盾", -1, -0.4, < 255, 0, 0 >, < 0, 1.0, 1.0 > )
+			SendHudMessageWithPriority( player, 93, LB_IFP_Translate( player, "Marked batteries cannot be used to recharge shields", "Baterias marcadas não podem ser usadas para recarregar escudos" ), -1, -0.4, < 255, 0, 0 >, < 0, 1.0, 1.0 > )
 		return
 	}
 
@@ -221,10 +221,10 @@ void function UseShieldBattery( entity player, bool attackButtonCancel = true )
 
 	bool isAmped = IsAmpedBattery( battery )
 	float r = isAmped ? 255.0 : 100.0
-	string text = attackButtonCancel ? "按攻击键取消" : "松开按键取消"
+	string text = attackButtonCancel ? LB_IFP_Translate( player, "Press Attack to cancel", "Pressione Atacar para cancelar" ) : LB_IFP_Translate( player, "Release key to cancel", "Solte o botão para cancelar" )
 	string tips = ""
 	if( attackButtonCancel )
-		tips = "\n你也可以通过按住 强化键（默认为C） 来快速使用电池"
+		tips = LB_IFP_Translate( player, "\nYou can also hold the Boost button (default: C) to quickly use a battery", "\nVocê também pode segurar o botão de impulso (padrão: C) para usar rapidamente uma bateria" )
 	float useTime = isAmped ? 1.5 : 1.0
 
 	if( attackButtonCancel )
@@ -236,11 +236,11 @@ void function UseShieldBattery( entity player, bool attackButtonCancel = true )
 	{
 		while( player.Anim_IsActive() && !ClassicRodeo_IsPlayerGrabbingTitan( player ) )
 		{
-			thread SendHudMessageWithPriority( player, 100, "正在等待动画结束\n" + text + tips, -1, -0.4, < r, 255, 100 >, < 0, 0.2, 0.0 > )
+			thread SendHudMessageWithPriority( player, 100, LB_IFP_Translate( player, "Waiting for animation to finish\n", "Aguardando o fim da animação\n" ) + text + tips, -1, -0.4, < r, 255, 100 >, < 0, 0.2, 0.0 > )
 			i = 6
 			WaitFrame()
 		}
-		thread SendHudMessageWithPriority( player, 100, "正在取出电池\n" + text + tips, -1, -0.4, < r, 255, 100 >, < 0, 0.2, 0.0 > )
+		thread SendHudMessageWithPriority( player, 100, LB_IFP_Translate( player, "Retrieving battery\n", "Retirando a bateria\n" ) + text + tips, -1, -0.4, < r, 255, 100 >, < 0, 0.2, 0.0 > )
 		WaitFrame()
 	}
 	battery.ClearParent()
@@ -254,7 +254,7 @@ void function UseShieldBattery( entity player, bool attackButtonCancel = true )
 	{
 		while( player.Anim_IsActive() && !ClassicRodeo_IsPlayerGrabbingTitan( player ) )
 		{
-			thread SendHudMessageWithPriority( player, 100, "正在等待动画结束\n" + text + tips, -1, -0.4, < r, 255, 100 >, < 0, 0.2, 0.0 > )
+			thread SendHudMessageWithPriority( player, 100, LB_IFP_Translate( player, "Waiting for animation to finish\n", "Aguardando o fim da animação\n" ) + text + tips, -1, -0.4, < r, 255, 100 >, < 0, 0.2, 0.0 > )
 			startTime = Time()
 			reEmitSound = true
 			StopSoundOnEntity( player, "Weapon_EnergySyphon_Charge_1P" )
@@ -268,7 +268,7 @@ void function UseShieldBattery( entity player, bool attackButtonCancel = true )
 
 		player.HolsterWeapon() // defensive fix
 		player.Server_TurnOffhandWeaponsDisabledOn()
-		thread SendHudMessageWithPriority( player, 100, "正在使用电池  "+ text +"\n[" + CreateHudProgressBarThroughTime( Time(), startTime, useTime ) + "]"+ tips, -1, -0.4, < r, 255, 100 >, < 0, 0.2, 0.0 > )
+		thread SendHudMessageWithPriority( player, 100, LB_IFP_Translate( player, "Using battery  ", "Usando bateria  " )+ text +"\n[" + CreateHudProgressBarThroughTime( Time(), startTime, useTime ) + "]"+ tips, -1, -0.4, < r, 255, 100 >, < 0, 0.2, 0.0 > )
 
 		if( !PlayerHasMaxBatteryCount( player ) )
 			return
@@ -281,7 +281,7 @@ void function UseShieldBattery( entity player, bool attackButtonCancel = true )
 	player.Signal( "DoneUseShieldBattery" )
 	results.canceledUsage = false
 	player.SetShieldHealth( player.GetShieldHealthMax() )
-	thread SendHudMessageWithPriority( player, 100, "护盾恢复\n"+ player.GetShieldHealth() +"/"+ player.GetShieldHealthMax(), -1, -0.4, < r, 255, 100 >, < 0, 1.0, 1.0 > )
+	thread SendHudMessageWithPriority( player, 100, LB_IFP_Translate( player, "Shield restored\n", "Escudo restaurado\n" )+ player.GetShieldHealth() +"/"+ player.GetShieldHealthMax(), -1, -0.4, < r, 255, 100 >, < 0, 1.0, 1.0 > )
 
 	entity shieldFXHandle = StartParticleEffectOnEntity_ReturnEntity( player, GetParticleSystemIndex( $"P_xo_armor_body_CP" ), FX_PATTACH_POINT_FOLLOW, player.LookupAttachment( "CHESTFOCUS" ) )
 

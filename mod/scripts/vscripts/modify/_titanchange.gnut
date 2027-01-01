@@ -67,16 +67,16 @@ void function InitTitanTitle( entity titan )
 	if( titan.IsNPC() && IsValid( GetPetTitanOwner( titan ) ) )
 	{
 		if( SoulHasPassive( soul, ePassives.PAS_ENHANCED_TITAN_AI ) )
-			title = "強化泰坦"
+			title = "Enhanced Titan"
 		else
-			title = "自動泰坦"
+			title = "Auto-Titan"
 		if( ClassicRodeo_GetSoulBatteryCount( soul ) == 0 )
-			title += " - 反應爐外漏"
+			title += " - Reactor leak"
 		else
 			title += " - " + expect string( soul.s.titanTitle )
 	}
 	else if( ClassicRodeo_GetSoulBatteryCount( soul ) == 0 )
-		title += " - 反應爐外漏"
+		title += " - Reactor leak"
 
 	titan.SetTitle( title )
 }
@@ -113,7 +113,7 @@ void function OnTitanfall( entity titan )
 
 	if( titan.GetModelName() == $"models/titans/light/titan_light_northstar_prime.mdl" )
 	{
-		soul.s.titanTitle <- "野獸四號"
+		soul.s.titanTitle <- "Brute 4"
 		soul.soul.titanLoadout.titanExecution = "execution_northstar_prime"
 
 		foreach( weapon in titan.GetMainWeapons() )
@@ -140,7 +140,7 @@ void function OnTitanfall( entity titan )
 	}
 	if( titan.GetModelName() == $"models/titans/medium/titan_medium_vanguard.mdl" && titan.GetCamo() == -1 && titan.GetSkin() == 3 )
 	{
-		soul.s.titanTitle <- "遠征"
+		soul.s.titanTitle <- "Expedition"
 		titan.SetSharedEnergyRegenDelay( 1.0 )
 		soul.s.SharedEnergyRegenDelay <- 1.0
 		titan.SetSharedEnergyRegenRate( 333.3 )
@@ -178,7 +178,7 @@ void function OnTitanfall( entity titan )
 	}
 	if( titan.GetModelName() == $"models/titans/heavy/titan_heavy_scorch_prime.mdl" )
 	{
-		soul.s.titanTitle <- "野牛"
+		soul.s.titanTitle <- "Bison"
 		soul.soul.titanLoadout.titanExecution = "execution_scorch_prime"
 
 		foreach( weapon in titan.GetMainWeapons() )
@@ -207,7 +207,7 @@ void function OnTitanfall( entity titan )
 	}
 	if( titan.GetModelName() == $"models/titans/medium/titan_medium_ion_prime.mdl" )
 	{
-		soul.s.titanTitle <- "執政官"
+		soul.s.titanTitle <- "Archon"
 		soul.soul.titanLoadout.titanExecution = "execution_ion"
 		titan.SetSharedEnergyRegenRate( 333.33 )
 		soul.s.SharedEnergyRegenRate <- 333.33
@@ -238,7 +238,7 @@ void function OnTitanfall( entity titan )
 	}
 	if( titan.GetModelName() == $"models/titans/light/titan_light_ronin_prime.mdl" )
 	{
-		soul.s.titanTitle <- "游俠"
+		soul.s.titanTitle <- "Ranger"
 		soul.s.shouldFPEmbark <- true
 		soul.s.classicExecution <- true
 
@@ -268,7 +268,7 @@ void function OnTitanfall( entity titan )
 	}
 	if( titan.GetModelName() == $"models/titans/medium/titan_medium_tone_prime.mdl" )
 	{
-		soul.s.titanTitle <- "天圖"
+		soul.s.titanTitle <- "Atlas"
 		soul.s.shouldFPEmbark <- true
 		soul.s.classicExecution <- true
 		titan.SetSharedEnergyTotal( 550 )
@@ -300,7 +300,7 @@ void function OnTitanfall( entity titan )
 	}
 	if( titan.GetModelName() == $"models/titans/heavy/titan_heavy_legion_prime.mdl" )
 	{
-		soul.s.titanTitle <- "巨妖"
+		soul.s.titanTitle <- "Kraken"
 		soul.s.shouldFPEmbark <- true
 		soul.s.classicExecution <- true
 		soul.SetTitanSoulNetInt( "upgradeCount", 4 )
@@ -332,7 +332,7 @@ void function OnTitanfall( entity titan )
 
 	if( titan.GetModelName() == $"models/titans/medium/titan_medium_vanguard.mdl" && ( titan.GetCamo() != -1 || titan.GetSkin() != 3 ) )
 	{
-		soul.s.titanTitle <- "帝王"
+		soul.s.titanTitle <- "Monarch"
 		soul.s.useBalanceSmoke <- true	// delete this to use vanilla smoke damage
 		if( SoulHasPassive( soul, ePassives.PAS_VANGUARD_SHIELD ) )
 			titan.GetOffhandWeapon( OFFHAND_SPECIAL ).AddMod( "tcp_balance" )
@@ -341,30 +341,30 @@ void function OnTitanfall( entity titan )
 	}
 	if( titan.GetModelName() == $"models/titans/medium/titan_medium_ajax.mdl" )
 	{
-		soul.s.titanTitle <- "離子"
+		soul.s.titanTitle <- "Ion"
 	}
 	if( titan.GetModelName() == $"models/titans/heavy/titan_heavy_ogre.mdl" )
 	{
-		soul.s.titanTitle <- "烈焰"
+		soul.s.titanTitle <- "Scorch"
 		titan.GetOffhandWeapon( OFFHAND_EQUIPMENT ).AddMod( "tcp_balance" )
 	}
 	if( titan.GetModelName() == $"models/titans/light/titan_light_raptor.mdl" )
 	{
-		soul.s.titanTitle <- "北極星"
+		soul.s.titanTitle <- "Northstar"
 	}
 	if( titan.GetModelName() == $"models/titans/light/titan_light_locust.mdl" )
 	{
-		soul.s.titanTitle <- "浪人"
+		soul.s.titanTitle <- "Ronin"
 		titan.GetOffhandWeapon( OFFHAND_SPECIAL ).AddMod( "tcp_balance" )
 		titan.GetOffhandWeapon( OFFHAND_EQUIPMENT ).AddMod( "tcp_balance" )
 	}
 	if( titan.GetModelName() == $"models/titans/medium/titan_medium_wraith.mdl" )
 	{
-		soul.s.titanTitle <- "強力"
+		soul.s.titanTitle <- "Tone"
 	}
 	if( titan.GetModelName() == $"models/titans/heavy/titan_heavy_deadbolt.mdl" )
 	{
-		soul.s.titanTitle <- "軍團"
+		soul.s.titanTitle <- "Legion"
 	}
 
 	InitTitanTitle( titan )

@@ -22,7 +22,7 @@ function MpTitanabilityBubbleShield_Init()
 	    PrecacheHUDMaterial( $"vgui/hud/dpad_bubble_shield_charge_2" )
     #endif
 
-	RegisterWeaponDamageSource( "mp_titanability_dash_shield", "牽引護盾" )
+	RegisterWeaponDamageSource( "mp_titanability_dash_shield", "Tractor Shield" )
 	AddDamageCallbackSourceID( eDamageSourceId.mp_titanability_dash_shield, DashShieldDamaged )
 }
 

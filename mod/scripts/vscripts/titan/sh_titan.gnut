@@ -76,8 +76,8 @@ function TitanShared_Init()
 	#endif
 
 	// tcp modify
-	RegisterWeaponDamageSource( "mp_killstreak_nuketitan", "核能彈射" )
-	RegisterWeaponDamageSource( "mp_killstreak_orbitalstrike", "軌道打擊" )
+	RegisterWeaponDamageSource( "mp_killstreak_nuketitan", "Nuclear Ejection" )
+	RegisterWeaponDamageSource( "mp_killstreak_orbitalstrike", "Orbital Strike" )
 }
 
 #if SERVER

@@ -1,0 +1,111 @@
+#if SERVER
+global function LB_IFP_LocalizedName
+global function LB_IFP_Translate
+#endif
+global function LB_IFP_Locale_Init
+
+#if SERVER
+struct
+{
+    table<entity, string> languageByPlayer
+    bool initialized = false
+} file
+#endif
+
+void function LB_IFP_Locale_Init()
+{
+#if SERVER
+    // Registration is idempotent within the current server script VM.
+    if ( file.initialized )
+        return
+    file.initialized = true
+    AddClientCommandCallback( "lb_ifp_set_language", LB_IFP_Locale_OnCommand )
+    AddCallback_OnClientDisconnected( LB_IFP_Locale_OnDisconnect )
+#elseif CLIENT
+    thread LB_IFP_Locale_SendClientSelection()
+#endif
+}
+
+#if SERVER
+bool function LB_IFP_Locale_OnCommand( entity player, array<string> args )
+{
+    if ( !IsValid( player ) || args.len() != 1 )
+        return false
+    string language = args[0]
+    if ( language != "en" && language != "pt" )
+        return false
+
+    if ( player in file.languageByPlayer )
+        file.languageByPlayer[player] = language
+    else
+        file.languageByPlayer[player] <- language
+    return true
+}
+
+void function LB_IFP_Locale_OnDisconnect( entity player )
+{
+    if ( player in file.languageByPlayer )
+        delete file.languageByPlayer[player]
+}
+
+string function LB_IFP_Translate( entity player, string englishText, string portugueseText )
+{
+    if ( IsValid( player ) && ( player in file.languageByPlayer ) && file.languageByPlayer[player] == "pt" )
+        return portugueseText
+    return englishText
+}
+#elseif CLIENT
+void function LB_IFP_Locale_SendClientSelection()
+{
+    // This is loaded using the player's own game language.
+    string language = Localize( "#LB_IFP_LANGUAGE" ) == "pt" ? "pt" : "en"
+    // Never assume the local player exists at ClientCallback time.
+    while ( true )
+    {
+        entity player = GetLocalClientPlayer()
+        if ( IsValid( player ) )
+        {
+            player.ClientCommand( "lb_ifp_set_language " + language )
+            return
+        }
+        WaitFrame()
+    }
+}
+#endif
+
+#if SERVER
+string function LB_IFP_LocalizedName( entity player, string canonicalText )
+{
+    switch ( canonicalText )
+    {
+        case "Expedition": return LB_IFP_Translate( player, canonicalText, "Expedição" )
+        case "Bison": return LB_IFP_Translate( player, canonicalText, "Bisão" )
+        case "Archon": return LB_IFP_Translate( player, canonicalText, "Arconte" )
+        case "Ranger": return LB_IFP_Translate( player, canonicalText, "Patrulheiro" )
+        case "Zipline Gun": return LB_IFP_Translate( player, canonicalText, "Arma de tirolesa" )
+        case "Cloak Field": return LB_IFP_Translate( player, canonicalText, "Campo de camuflagem" )
+        case "Wrecking Ball": return LB_IFP_Translate( player, canonicalText, "Bola destruidora" )
+        case "Gravity Lift": return LB_IFP_Translate( player, canonicalText, "Elevador gravitacional" )
+        case "Holo Shift": return LB_IFP_Translate( player, canonicalText, "Translocação holográfica" )
+        case "Smoke Trap": return LB_IFP_Translate( player, canonicalText, "Armadilha de fumaça" )
+        case "Grapple": return LB_IFP_Translate( player, canonicalText, "Gancho" )
+        case "Phase": return LB_IFP_Translate( player, canonicalText, "Fase" )
+        case "Cloak": return LB_IFP_Translate( player, canonicalText, "Camuflagem" )
+        case "Stim": return LB_IFP_Translate( player, canonicalText, "Estimulante" )
+        case "Pulse Blade": return LB_IFP_Translate( player, canonicalText, "Lâmina de pulso" )
+        case "Holo Pilot": return LB_IFP_Translate( player, canonicalText, "Piloto holográfico" )
+        case "A-Wall": return LB_IFP_Translate( player, canonicalText, "Parede A" )
+        case "Kicked for idling too long when the server was nearly full": return LB_IFP_Translate( player, canonicalText, "Expulso por inatividade prolongada quando o servidor estava quase lotado" )
+        case "Kicked for idling too long": return LB_IFP_Translate( player, canonicalText, "Expulso por inatividade prolongada" )
+        case "\x1b[94mSkip this match?": return LB_IFP_Translate( player, canonicalText, "\x1b[94mPular esta partida?" )
+        case "System": return LB_IFP_Translate( player, canonicalText, "Sistema" )
+        case "New vote": return LB_IFP_Translate( player, canonicalText, "Nova votação" )
+        case "No active vote": return LB_IFP_Translate( player, canonicalText, "Nenhuma votação ativa" )
+        case "\x1b[33mVoting has ended! Result: \x1b[36mTie; treated as a No majority": return LB_IFP_Translate( player, canonicalText, "\x1b[33mA votação terminou! Resultado: \x1b[36mEmpate; considerado maioria de votos Não" )
+        case "\x1b[33mVoting has ended! Result: \x1b[36mYes majority": return LB_IFP_Translate( player, canonicalText, "\x1b[33mA votação terminou! Resultado: \x1b[36mMaioria de votos Sim" )
+        case "\x1b[33mVoting has ended! Result: \x1b[36mNo majority": return LB_IFP_Translate( player, canonicalText, "\x1b[33mA votação terminou! Resultado: \x1b[36mMaioria de votos Não" )
+        case "\x1b[33mVoting has ended! Result: \x1b[36mYes majority, but the required minimum Yes votes was not reached; treated as a No majority": return LB_IFP_Translate( player, canonicalText, "\x1b[33mA votação terminou! Resultado: \x1b[36mMaioria de votos Sim, mas não atingiu o mínimo de votos Sim; considerado maioria de votos Não" )
+    }
+    return canonicalText
+}
+#endif

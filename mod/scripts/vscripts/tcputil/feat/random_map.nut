@@ -63,7 +63,7 @@ void function RandomMap( float waitTime )
 
 	string map = file.mapPlaylist[i]
 	foreach( player in GetPlayerArray() )
-		SendHudMessageWithPriority( player, 102, "下一局地图为："+ GetMapTitleName( map ) +"\n\n\n"+ file.customText, -1, 0.3, < 200, 200, 255 >, < 0.5, 10, 0 > )
+		SendHudMessageWithPriority( player, 102, LB_IFP_Translate( player, "Next map: ", "Próximo mapa: " )+ GetMapTitleName( map, player ) +"\n\n\n"+ file.customText, -1, 0.3, < 200, 200, 255 >, < 0.5, 10, 0 > )
 
 	wait waitTime
 
@@ -84,40 +84,40 @@ array<string> function RandomArrayElem( array<string> a )
 	return c
 }
 
-string function GetMapTitleName( string map )
+string function GetMapTitleName( string map, entity player )
 {
 	switch( map )
 	{
 		case "mp_black_water_canal":
-			return "黑水運河"
+			return LB_IFP_Translate( player, "Black Water Canal", "Canal de Águas Negras" )
 		case "mp_angel_city":
-			return "天使城"
+			return LB_IFP_Translate( player, "Angel City", "Angel City" )
 		case "mp_drydock":
-			return "乾塢"
+			return LB_IFP_Translate( player, "Drydock", "Doca Seca" )
 		case "mp_eden":
-			return "伊甸"
+			return LB_IFP_Translate( player, "Eden", "Éden" )
 		case "mp_colony02":
-			return "殖民地"
+			return LB_IFP_Translate( player, "Colony", "Colônia" )
 		case "mp_relic02":
-			return "遺跡"
+			return LB_IFP_Translate( player, "Relic", "Relíquia" )
 		case "mp_grave":
-			return "新興城鎮"
+			return LB_IFP_Translate( player, "Boomtown", "Boomtown" )
 		case "mp_thaw":
-			return "係外行星"
+			return LB_IFP_Translate( player, "Exoplanet", "Exoplaneta" )
 		case "mp_glitch":
-			return "異常"
+			return LB_IFP_Translate( player, "Glitch", "Falha" )
 		case "mp_homestead":
-			return "家園"
+			return LB_IFP_Translate( player, "Homestead", "Propriedade" )
 		case "mp_wargames":
-			return "戰爭游戲"
+			return LB_IFP_Translate( player, "War Games", "Jogos de Guerra" )
 		case "mp_forwardbase_kodai":
-			return "虎大前進基地"
+			return LB_IFP_Translate( player, "Forwardbase Kodai", "Base Avançada Kodai" )
 		case "mp_complex3":
-			return "綜合設施"
+			return LB_IFP_Translate( player, "Complex", "Complexo" )
 		case "mp_rise":
-			return "崛起"
+			return LB_IFP_Translate( player, "Rise", "Ascensão" )
 		case "mp_crashsite3":
-			return "墜機現場"
+			return LB_IFP_Translate( player, "Crash Site", "Local da Queda" )
 	}
 	return "UNKNOWN"
 }

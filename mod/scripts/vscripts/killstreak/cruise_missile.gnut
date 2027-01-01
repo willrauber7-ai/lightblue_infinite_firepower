@@ -9,7 +9,7 @@ struct{
 void function CruiseMissile_Init()
 {
 	PrecacheModel( $"models/Robots/turret_rocket/turret_rocket.mdl" )
-	RegisterWeaponDamageSource( "mp_weapon_cruise_missile", "巡飛彈" )
+	RegisterWeaponDamageSource( "mp_weapon_cruise_missile", "Cruise Missile" )
 	RegisterSignal( "UsingCruiseMissile" )
 	RegisterSignal( "CalculateCruiseMissilePoint" )
 	RegisterSignal( "CruiseMissileExplode" )
@@ -107,11 +107,11 @@ void function CruiseMissileAnim_Think( entity owner, vector cmFireOrigin, vector
 			continue
 		if( player.GetTeam() == owner.GetTeam() )
 		{
-			RUIQueue_NSSendLargeMessageToPlayer( player,"友方巡飛彈投放中！", "投放飛艇會標記出所有敵人的的位置！", 7, "rui/callsigns/callsign_95_col" )
+			RUIQueue_NSSendLargeMessageToPlayer( player,LB_IFP_Translate( player, "Friendly cruise missile deploying!", "Míssil de cruzeiro aliado em lançamento!" ), LB_IFP_Translate( player, "The deployment airship will mark all enemy locations!", "A aeronave de lançamento marcará todas as posições inimigas!" ), 7, "rui/callsigns/callsign_95_col" )
 			EmitSoundOnEntityOnlyToPlayer( player, player, "lstar_lowammowarning" )
 			continue
 		}
-		RUIQueue_NSSendLargeMessageToPlayer( player,"巡飛彈來襲！", "注意頭頂！投放飛艇會標記出你的的位置！", 7, "rui/callsigns/callsign_95_col" )
+		RUIQueue_NSSendLargeMessageToPlayer( player,LB_IFP_Translate( player, "Incoming cruise missile!", "Míssil de cruzeiro se aproximando!" ), LB_IFP_Translate( player, "Look above! The deployment airship will mark your location!", "Olhe para cima! A aeronave de lançamento marcará sua posição!" ), 7, "rui/callsigns/callsign_95_col" )
 		EmitSoundOnEntityOnlyToPlayer( player, player, "lstar_lowammowarning" )
 	}
 
@@ -505,16 +505,16 @@ void function CruiseMissileThink( entity weapon, entity weaponOwner, entity miss
 			StatusEffect_AddTimed( weaponOwner, eStatusEffect.stim_visual_effect, 1.0, 0.1, 0 )
 			Remote_CallFunction_Replay( weaponOwner, "ServerCallback_ScreenShake", 400, 200, 0.2 )
 			if( weaponOwner.s.dropShipAlive )
-				SendHudMessageWithPriority( weaponOwner, 91, "投放艇战区扫描标记信息系统在线\n//////////////// 动力段已启动 ////////////////\n巡弋飞弹自毁倒计时 T-"+ float( sec + 70 ) / 10 +"s", -1, -0.3, < 255, 0, 0 >, < 0, 0.2, 0 > )
+				SendHudMessageWithPriority( weaponOwner, 91, LB_IFP_Translate( weaponOwner, "Deployment vessel battlefield scanner online\n//////////////// Powered stage started ////////////////\nCruise missile self-destruct countdown T-", "Scanner da aeronave de lançamento online\n//////////////// Estágio motorizado iniciado ////////////////\nContagem regressiva de autodestruição T-" )+ float( sec + 70 ) / 10 +"s", -1, -0.3, < 255, 0, 0 >, < 0, 0.2, 0 > )
 			else
-				SendHudMessageWithPriority( weaponOwner, 91, "//////// 投放艇信号丢失 ////////\n//////////////// 动力段已启动 ////////////////\n巡弋飞弹自毁倒计时 T-"+ float( sec + 70 ) / 10 +"s", -1, -0.3, < 255, 0, 0 >, < 0, 0.2, 0 > )
+				SendHudMessageWithPriority( weaponOwner, 91, LB_IFP_Translate( weaponOwner, "//////// Deployment vessel signal lost ////////\n//////////////// Powered stage started ////////////////\nCruise missile self-destruct countdown T-", "//////// Sinal da aeronave de lançamento perdido ////////\n//////////////// Estágio motorizado iniciado ////////////////\nContagem regressiva de autodestruição T-" )+ float( sec + 70 ) / 10 +"s", -1, -0.3, < 255, 0, 0 >, < 0, 0.2, 0 > )
 		}
 		else
 		{
 			if( weaponOwner.s.dropShipAlive )
-				SendHudMessageWithPriority( weaponOwner, 91, "投放艇战区扫描标记信息系统在线\n缓冲段燃料剩余时间 T-" + float( sec ) / 10 +"s\n按住 攻击键 立刻启动动力段", -1, -0.3, < 255, 0, 0 >, < 0, 0.2, 0 > )
+				SendHudMessageWithPriority( weaponOwner, 91, LB_IFP_Translate( weaponOwner, "Deployment vessel battlefield scanner online\nCoasting-stage fuel time remaining T-", "Scanner da aeronave de lançamento online\nTempo restante de combustível no estágio de deslocamento T-" ) + float( sec ) / 10 +LB_IFP_Translate( weaponOwner, "s\nHold Attack to start the powered stage immediately", "s\nSegure Atacar para iniciar imediatamente o estágio motorizado" ), -1, -0.3, < 255, 0, 0 >, < 0, 0.2, 0 > )
 			else
-				SendHudMessageWithPriority( weaponOwner, 91, "//////// 投放艇信号丢失 ////////\n缓冲段燃料剩余时间 T-" + float( sec ) / 10 +"s\n按住 攻击键 立刻启动动力段", -1, -0.3, < 255, 0, 0 >, < 0, 0.2, 0 > )
+				SendHudMessageWithPriority( weaponOwner, 91, LB_IFP_Translate( weaponOwner, "//////// Deployment vessel signal lost ////////\nCoasting-stage fuel time remaining T-", "//////// Sinal da aeronave de lançamento perdido ////////\nTempo restante de combustível no estágio de deslocamento T-" ) + float( sec ) / 10 +LB_IFP_Translate( weaponOwner, "s\nHold Attack to start the powered stage immediately", "s\nSegure Atacar para iniciar imediatamente o estágio motorizado" ), -1, -0.3, < 255, 0, 0 >, < 0, 0.2, 0 > )
 		}
 
 		WaitFrame()

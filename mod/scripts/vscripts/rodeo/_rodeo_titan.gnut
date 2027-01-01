@@ -3553,7 +3553,7 @@ void function ClassicRodeo_SequenceThink( entity rodeoPilot, entity titanSoul, R
 			{
 				if( GetBatteryOnBack( rodeoPilot ).GetSkin() == 1 )
 				{
-					SendHudMessageWithPriority( rodeoPilot, 91.1, "你不能将标记电池给予友军泰坦", -1, -0.3, < 255, 0, 0 >, < 0.2, 1.0, 1.0 > )
+					SendHudMessageWithPriority( rodeoPilot, 91.1, LB_IFP_Translate( rodeoPilot, "You cannot give a marked battery to a friendly Titan", "Você não pode dar uma bateria marcada a um Titã aliado" ), -1, -0.3, < 255, 0, 0 >, < 0.2, 1.0, 1.0 > )
 					continue
 				}
 			}
@@ -3754,12 +3754,12 @@ void function ClassicRodeo_DoHintsBaseOnRodeoConditions( entity player, entity t
 	
 		if( titanSoul.GetTeam() != player.GetTeam() )
 		{
-			msg = "射击电池仓以快速毁减敌方泰坦"
+			msg = LB_IFP_Translate( player, "Shoot the battery compartment to quickly doom the enemy Titan", "Atire no compartimento da bateria para condenar rapidamente o Titã inimigo" )
 			color = < 255, 0, 0 >
 		}
 		else if( PlayerHasBattery( player ) )
 		{
-			msg = "轻按 使用键（默认为\"E\"）给予电池"
+			msg = LB_IFP_Translate( player, "Tap Use (default: \"E\") to give a battery", "Toque em Usar (padrão: \"E\") para fornecer uma bateria" )
 			int skin = GetBatteryOnBack( player ).GetSkin()
 			if( skin == 0 )
 				color = < 100, 255, 100 >
@@ -3775,7 +3775,7 @@ void function ClassicRodeo_DoHintsBaseOnRodeoConditions( entity player, entity t
 	}
 
 /*	bool sameTeam = titanSoul.GetTeam() == player.GetTeam()
-	string curHints = sameTeam ? "輕按 使用鍵 (默認為\"E\") 給予電池" : "射擊電池倉以快速毀減敵方泰坦"
+	string curHints = sameTeam ? "Tap Use (default: \"E\") to give a battery" : "Shoot the battery compartment to quickly doom the enemy Titan"
 
 	while( sameTeam && !PlayerHasBattery( player ) )
 		WaitFrame()

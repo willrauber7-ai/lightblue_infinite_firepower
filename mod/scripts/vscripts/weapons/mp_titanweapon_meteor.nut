@@ -80,7 +80,7 @@ function MpTitanweaponMeteor_Init()
 
 	MpTitanweaponFlameWall_Init()
 
-	RegisterWeaponDamageSource( "mp_titanweapon_firewall_shotgun", "龍息彈" )
+	RegisterWeaponDamageSource( "mp_titanweapon_firewall_shotgun", "Dragon's Breath" )
 	AddDamageCallbackSourceID( eDamageSourceId.mp_titanweapon_meteor, Meteor_DamagedTarget )
 	AddDamageCallbackSourceID( eDamageSourceId.mp_titanweapon_firewall_shotgun, FireWallShotGun_DamagedTarget )
 }

@@ -1,0 +1,3410 @@
+{
+  "T000": {
+    "english": "Unused killstreak reward!",
+    "portuguese": "Recompensa por sequência de abates não utilizada!",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_killstreak.gnut",
+        "line": 170,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T001": {
+    "english": "While a Pilot, press Titan Utility (default: G) to open the menu!",
+    "portuguese": "Como Piloto, pressione a habilidade auxiliar do Titã (padrão: G) para abrir o menu!",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_killstreak.gnut",
+        "line": 170,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/_killstreak.gnut",
+        "line": 172,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/_killstreak.gnut",
+        "line": 182,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/_killstreak.gnut",
+        "line": 214,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/_killstreak.gnut",
+        "line": 219,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/_killstreak.gnut",
+        "line": 224,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/_killstreak.gnut",
+        "line": 229,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/_killstreak.gnut",
+        "line": 238,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/killstreak_airdrop.gnut",
+        "line": 180,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T002": {
+    "english": "Fold Weapon ready",
+    "portuguese": "Arma de Dobra pronta",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_killstreak.gnut",
+        "line": 172,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/_killstreak.gnut",
+        "line": 238,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T003": {
+    "english": "You evacuated successfully last match. Random killstreak reward granted!",
+    "portuguese": "Você evacuou com sucesso na última partida. Recompensa aleatória por sequência de abates concedida!",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_killstreak.gnut",
+        "line": 182,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T004": {
+    "english": "Nuclear Titan acquired!",
+    "portuguese": "Titã Nuclear obtido!",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_killstreak.gnut",
+        "line": 214,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T005": {
+    "english": "Cruise Missile acquired!",
+    "portuguese": "Míssil de cruzeiro obtido!",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_killstreak.gnut",
+        "line": 219,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T006": {
+    "english": "Bouncy Ball acquired!",
+    "portuguese": "Bola saltitante obtida!",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_killstreak.gnut",
+        "line": 224,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T007": {
+    "english": "Orbital Strike acquired!",
+    "portuguese": "Ataque orbital obtido!",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_killstreak.gnut",
+        "line": 229,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T008": {
+    "english": "Evacuation successful! A random killstreak reward will be granted next match",
+    "portuguese": "Evacuação bem-sucedida! Uma recompensa aleatória será concedida na próxima partida",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_killstreak.gnut",
+        "line": 250,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T009": {
+    "english": "Nuclear Titan",
+    "portuguese": "Titã Nuclear",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_ksgui.gnut",
+        "line": 102,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T010": {
+    "english": "Cruise Missile",
+    "portuguese": "Míssil de cruzeiro",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_ksgui.gnut",
+        "line": 102,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T011": {
+    "english": "Orbital Strike",
+    "portuguese": "Ataque orbital",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_ksgui.gnut",
+        "line": 102,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T012": {
+    "english": "Fold Weapon",
+    "portuguese": "Arma de Dobra",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_ksgui.gnut",
+        "line": 102,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T013": {
+    "english": "Drop Battery",
+    "portuguese": "Soltar bateria",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_ksgui.gnut",
+        "line": 102,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T014": {
+    "english": "Use Battery",
+    "portuguese": "Usar bateria",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_ksgui.gnut",
+        "line": 102,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T015": {
+    "english": "Tap to cycle == Main Menu == Hold to select\\n\\n",
+    "portuguese": "Toque para alternar == Menu principal == Segure para selecionar\\n\\n",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_ksgui.gnut",
+        "line": 211,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T016": {
+    "english": "Nothing here (^･ｪ･^)\\nPick up a battery or earn a killstreak reward",
+    "portuguese": "Nada aqui (^･ｪ･^)\\nPegue uma bateria ou ganhe uma recompensa por sequência de abates",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_ksgui.gnut",
+        "line": 218,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T017": {
+    "english": "\\nHealth: ",
+    "portuguese": "\\nVida: ",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_ksgui.gnut",
+        "line": 278,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/_ksgui.gnut",
+        "line": 297,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T018": {
+    "english": "Shield hit",
+    "portuguese": "Escudo atingido",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_ksgui.gnut",
+        "line": 291,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T019": {
+    "english": "Shield broken",
+    "portuguese": "Escudo destruído",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_ksgui.gnut",
+        "line": 293,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T020": {
+    "english": " Shield: ",
+    "portuguese": " Escudo: ",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_ksgui.gnut",
+        "line": 297,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T021": {
+    "english": "\\n==== Killstreak reward progress ====\\n",
+    "portuguese": "\\n==== Progresso das recompensas por sequência de abates ====\\n",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_ksgui.gnut",
+        "line": 310,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T022": {
+    "english": "Total kills[",
+    "portuguese": "Abates totais[",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_ksgui.gnut",
+        "line": 312,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/_ksgui.gnut",
+        "line": 313,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T023": {
+    "english": "] Nuclear Titan\\n",
+    "portuguese": "] Titã Nuclear\\n",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_ksgui.gnut",
+        "line": 312,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T024": {
+    "english": "] Cruise Missile\\n",
+    "portuguese": "] Míssil de cruzeiro\\n",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_ksgui.gnut",
+        "line": 313,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T025": {
+    "english": "Killstreak[",
+    "portuguese": "Sequência de abates[",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_ksgui.gnut",
+        "line": 314,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/_ksgui.gnut",
+        "line": 315,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T026": {
+    "english": "] Orbital Strike\\n",
+    "portuguese": "] Ataque orbital\\n",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_ksgui.gnut",
+        "line": 314,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T027": {
+    "english": "] Bouncy Ball\\n",
+    "portuguese": "] Bola saltitante\\n",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_ksgui.gnut",
+        "line": 315,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T028": {
+    "english": "Consecutive kills[",
+    "portuguese": "Abates consecutivos[",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_ksgui.gnut",
+        "line": 316,
+        "mode": "comment"
+      }
+    ]
+  },
+  "T029": {
+    "english": "] Fold Weapon\\n",
+    "portuguese": "] Arma de Dobra\\n",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/_ksgui.gnut",
+        "line": 316,
+        "mode": "comment"
+      }
+    ]
+  },
+  "T030": {
+    "english": "Cruise Missile",
+    "portuguese": "Míssil de cruzeiro",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/cruise_missile.gnut",
+        "line": 12,
+        "mode": "english-fallback"
+      }
+    ]
+  },
+  "T031": {
+    "english": "Friendly cruise missile deploying!",
+    "portuguese": "Míssil de cruzeiro aliado em lançamento!",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/cruise_missile.gnut",
+        "line": 110,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T032": {
+    "english": "The deployment airship will mark all enemy locations!",
+    "portuguese": "A aeronave de lançamento marcará todas as posições inimigas!",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/cruise_missile.gnut",
+        "line": 110,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T033": {
+    "english": "Incoming cruise missile!",
+    "portuguese": "Míssil de cruzeiro se aproximando!",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/cruise_missile.gnut",
+        "line": 114,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T034": {
+    "english": "Look above! The deployment airship will mark your location!",
+    "portuguese": "Olhe para cima! A aeronave de lançamento marcará sua posição!",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/cruise_missile.gnut",
+        "line": 114,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T035": {
+    "english": "Deployment vessel battlefield scanner online\\n//////////////// Powered stage started ////////////////\\nCruise missile self-destruct countdown T-",
+    "portuguese": "Scanner da aeronave de lançamento online\\n//////////////// Estágio motorizado iniciado ////////////////\\nContagem regressiva de autodestruição T-",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/cruise_missile.gnut",
+        "line": 508,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T036": {
+    "english": "//////// Deployment vessel signal lost ////////\\n//////////////// Powered stage started ////////////////\\nCruise missile self-destruct countdown T-",
+    "portuguese": "//////// Sinal da aeronave de lançamento perdido ////////\\n//////////////// Estágio motorizado iniciado ////////////////\\nContagem regressiva de autodestruição T-",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/cruise_missile.gnut",
+        "line": 510,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T037": {
+    "english": "Deployment vessel battlefield scanner online\\nCoasting-stage fuel time remaining T-",
+    "portuguese": "Scanner da aeronave de lançamento online\\nTempo restante de combustível no estágio de deslocamento T-",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/cruise_missile.gnut",
+        "line": 515,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T038": {
+    "english": "s\\nHold Attack to start the powered stage immediately",
+    "portuguese": "s\\nSegure Atacar para iniciar imediatamente o estágio motorizado",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/cruise_missile.gnut",
+        "line": 515,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/cruise_missile.gnut",
+        "line": 517,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T039": {
+    "english": "//////// Deployment vessel signal lost ////////\\nCoasting-stage fuel time remaining T-",
+    "portuguese": "//////// Sinal da aeronave de lançamento perdido ////////\\nTempo restante de combustível no estágio de deslocamento T-",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/cruise_missile.gnut",
+        "line": 517,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T040": {
+    "english": "Care package inbound! ",
+    "portuguese": "Cápsula de suprimentos a caminho! ",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/killstreak_airdrop.gnut",
+        "line": 47,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T041": {
+    "english": "Use the care package to receive a random killstreak reward!",
+    "portuguese": "Use a cápsula de suprimentos para receber uma recompensa aleatória por sequência de abates!",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/killstreak_airdrop.gnut",
+        "line": 47,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T042": {
+    "english": "Open",
+    "portuguese": "Abrir",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/killstreak_airdrop.gnut",
+        "line": 54,
+        "mode": "english-fallback"
+      }
+    ]
+  },
+  "T043": {
+    "english": "Hold %use% to ",
+    "portuguese": "Segure %use% para ",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/killstreak_airdrop.gnut",
+        "line": 148,
+        "mode": "english-fallback"
+      }
+    ]
+  },
+  "T044": {
+    "english": "Press %use% to ",
+    "portuguese": "Pressione %use% para ",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/killstreak_airdrop.gnut",
+        "line": 148,
+        "mode": "english-fallback"
+      }
+    ]
+  },
+  "T045": {
+    "english": "Killstreak reward obtained from the care package",
+    "portuguese": "Recompensa por sequência de abates obtida da cápsula de suprimentos",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/killstreak_airdrop.gnut",
+        "line": 180,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T046": {
+    "english": "Fold",
+    "portuguese": "Dobra",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/nuclear_bomb.gnut",
+        "line": 15,
+        "mode": "english-fallback"
+      }
+    ]
+  },
+  "T047": {
+    "english": "[Error: Player offline]",
+    "portuguese": "[Erro: jogador desconectado]",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/nuclear_bomb.gnut",
+        "line": 327,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T048": {
+    "english": "\\nDetected ",
+    "portuguese": "\\nDetectado ",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/nuclear_bomb.gnut",
+        "line": 332,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/nuclear_bomb.gnut",
+        "line": 338,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/nuclear_bomb.gnut",
+        "line": 343,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/nuclear_bomb.gnut",
+        "line": 352,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/nuclear_bomb.gnut",
+        "line": 357,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/nuclear_bomb.gnut",
+        "line": 362,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/nuclear_bomb.gnut",
+        "line": 367,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/nuclear_bomb.gnut",
+        "line": 372,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T049": {
+    "english": "'s Fold Weapon strike\\nEstimated time of arrival ETA T-20s\\n",
+    "portuguese": ": ataque da Arma de Dobra\\nTempo estimado de chegada ETA T-20s\\n",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/nuclear_bomb.gnut",
+        "line": 332,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/nuclear_bomb.gnut",
+        "line": 338,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/nuclear_bomb.gnut",
+        "line": 343,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T050": {
+    "english": "'s Fold Weapon strike\\nEstimated time of arrival ETA T-",
+    "portuguese": ": ataque da Arma de Dobra\\nTempo estimado de chegada ETA T-",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/nuclear_bomb.gnut",
+        "line": 352,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/nuclear_bomb.gnut",
+        "line": 357,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/nuclear_bomb.gnut",
+        "line": 362,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/nuclear_bomb.gnut",
+        "line": 367,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T051": {
+    "english": "'s Fold Weapon strike\\nEstimated time of arrival ETA  T-",
+    "portuguese": ": ataque da Arma de Dobra\\nTempo estimado de chegada ETA  T-",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/nuclear_bomb.gnut",
+        "line": 372,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T052": {
+    "english": "Incoming area bombardment!",
+    "portuguese": "Bombardeio em área se aproximando!",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/orbital_strike.gnut",
+        "line": 80,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T053": {
+    "english": "Watch the sky......",
+    "portuguese": "Cuidado com o céu......",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/orbital_strike.gnut",
+        "line": 80,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T054": {
+    "english": "\\nYou must be a Pilot to drop a battery",
+    "portuguese": "\\nVocê precisa estar como Piloto para soltar uma bateria",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 15,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T055": {
+    "english": "\\nYou cannot drop a battery while dead",
+    "portuguese": "\\nVocê não pode soltar uma bateria enquanto estiver morto",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 17,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T056": {
+    "english": "\\nYou have no batteries",
+    "portuguese": "\\nVocê não tem baterias",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 19,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 139,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T057": {
+    "english": "\\n\\nBattery dropped!",
+    "portuguese": "\\n\\nBateria solta!",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 36,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T058": {
+    "english": "\\nYou can also hold Titan Utility (default: G)\\nwith the GUI closed to quickly drop a battery",
+    "portuguese": "\\nVocê também pode segurar a habilidade auxiliar do Titã (padrão: G)\\ncom o menu fechado para soltar uma bateria rapidamente",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 38,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T059": {
+    "english": "\\nYou have no Nuclear Titans",
+    "portuguese": "\\nVocê não tem Titãs Nucleares",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 51,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T060": {
+    "english": "\\nYou must be a Pilot to deploy a Nuclear Titan",
+    "portuguese": "\\nVocê precisa estar como Piloto para enviar um Titã Nuclear",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 53,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T061": {
+    "english": "\\nNote! In Frontier War, Nuclear Titans can only defend your base",
+    "portuguese": "\\nAtenção! No modo Guerra da Fronteira, os Titãs Nucleares só podem defender sua base",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 59,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T062": {
+    "english": "\\nKeep holding to deploy more Nuclear Titans\\nSuccessfully deployed 1 Nuclear Titan\\nRemaining: ",
+    "portuguese": "\\nContinue segurando para enviar mais Titãs Nucleares\\n1 Titã Nuclear enviado com sucesso\\nRestam: ",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 60,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T063": {
+    "english": " Nuclear Titans to deploy",
+    "portuguese": " Titãs Nucleares a enviar",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 60,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T064": {
+    "english": "\\nYou have no cruise missiles",
+    "portuguese": "\\nVocê não tem mísseis de cruzeiro",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 67,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T065": {
+    "english": "\\nYou cannot use a cruise missile while dead",
+    "portuguese": "\\nVocê não pode usar um míssil de cruzeiro enquanto estiver morto",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 69,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T066": {
+    "english": "\\nYou must be a Pilot to use a cruise missile",
+    "portuguese": "\\nVocê precisa estar como Piloto para usar um míssil de cruzeiro",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 71,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T067": {
+    "english": "\\nYou cannot use a cruise missile while rodeoing",
+    "portuguese": "\\nVocê não pode usar um míssil de cruzeiro durante um rodeio",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 73,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T068": {
+    "english": "\\nYou cannot use a cruise missile while attached to a parent entity",
+    "portuguese": "\\nVocê não pode usar um míssil de cruzeiro enquanto estiver preso a outra entidade",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 75,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T069": {
+    "english": "\\nYou cannot use a cruise missile during an animation",
+    "portuguese": "\\nVocê não pode usar um míssil de cruzeiro durante uma animação",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 77,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 105,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T070": {
+    "english": "\\nYou cannot use a cruise missile while phased",
+    "portuguese": "\\nVocê não pode usar um míssil de cruzeiro enquanto estiver em fase",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 79,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T071": {
+    "english": "\\nYou must be standing on the ground to use a cruise missile",
+    "portuguese": "\\nVocê precisa estar no chão para usar um míssil de cruzeiro",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 81,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T072": {
+    "english": "\\nReturn to the combat area to use a cruise missile",
+    "portuguese": "\\nVolte à área de combate para usar um míssil de cruzeiro",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 83,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T073": {
+    "english": "\\nYou are already using a cruise missile",
+    "portuguese": "\\nVocê já está usando um míssil de cruzeiro",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 85,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T074": {
+    "english": "\\nYou have no VTOLs",
+    "portuguese": "\\nVocê não tem VTOL",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 95,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T075": {
+    "english": "\\nYou cannot use a VTOL while dead",
+    "portuguese": "\\nVocê não pode usar VTOL enquanto estiver morto",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 97,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T076": {
+    "english": "\\nYou must be a Pilot to use a VTOL",
+    "portuguese": "\\nVocê precisa estar como Piloto para usar VTOL",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 99,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T077": {
+    "english": "\\nYou cannot use a VTOL while rodeoing",
+    "portuguese": "\\nVocê não pode usar VTOL durante um rodeio",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 101,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T078": {
+    "english": "\\nYou cannot use a VTOL while attached to a parent entity",
+    "portuguese": "\\nVocê não pode usar VTOL enquanto estiver preso a outra entidade",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 103,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T079": {
+    "english": "\\nLeave phase space to use a VTOL",
+    "portuguese": "\\nSaia do espaço de fase para usar VTOL",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 107,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T080": {
+    "english": "\\nYou must be standing on the ground to use a VTOL",
+    "portuguese": "\\nVocê precisa estar no chão para usar VTOL",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 109,
+        "mode": "comment"
+      }
+    ]
+  },
+  "T081": {
+    "english": "\\nYou are already using a VTOL",
+    "portuguese": "\\nVocê já está usando VTOL",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 111,
+        "mode": "comment"
+      }
+    ]
+  },
+  "T082": {
+    "english": "\\nThere is already a VTOL on the field",
+    "portuguese": "\\nJá existe um VTOL no campo",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 114,
+        "mode": "comment"
+      }
+    ]
+  },
+  "T083": {
+    "english": "\\nFold Weapon offline",
+    "portuguese": "\\nArma de Dobra indisponível",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 124,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 126,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T084": {
+    "english": "\\nYou must be a Pilot to use a battery",
+    "portuguese": "\\nVocê precisa estar como Piloto para usar uma bateria",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 135,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T085": {
+    "english": "\\nYou cannot use a battery while dead",
+    "portuguese": "\\nVocê não pode usar uma bateria enquanto estiver morto",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 137,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T086": {
+    "english": "\\nShield full",
+    "portuguese": "\\nEscudo cheio",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 141,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T087": {
+    "english": "Marked batteries cannot be used to recharge shields",
+    "portuguese": "Baterias marcadas não podem ser usadas para recarregar escudos",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 144,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/_pilotshield.gnut",
+        "line": 152,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T088": {
+    "english": "\\nYou have no orbital strikes",
+    "portuguese": "\\nVocê não tem ataques orbitais",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 154,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T089": {
+    "english": "\\nYou cannot deploy an orbital strike while dead",
+    "portuguese": "\\nVocê não pode enviar um ataque orbital enquanto estiver morto",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 156,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T090": {
+    "english": "\\nYou must be a Pilot to deploy an orbital strike",
+    "portuguese": "\\nVocê precisa estar como Piloto para enviar um ataque orbital",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 158,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T091": {
+    "english": "\\nYou cannot deploy an orbital strike during an animation",
+    "portuguese": "\\nVocê não pode enviar um ataque orbital durante uma animação",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 160,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T092": {
+    "english": "\\nOrbital strike deployed\\nThrow the marked battery at the desired target to begin",
+    "portuguese": "\\nAtaque orbital enviado\\nJogue a bateria marcada no local desejado para começar",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 169,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T093": {
+    "english": "\\nYou have no SCP-018",
+    "portuguese": "\\nVocê não tem SCP-018",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 191,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T094": {
+    "english": "\\nYou cannot deploy SCP-018 while dead",
+    "portuguese": "\\nVocê não pode lançar SCP-018 enquanto estiver morto",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 193,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T095": {
+    "english": "\\nYou must be a Pilot to deploy SCP-018",
+    "portuguese": "\\nVocê precisa estar como Piloto para lançar SCP-018",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 195,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T096": {
+    "english": "\\nYou have already deployed SCP-018. Use your ordnance to throw it\\nTips: This ball bounces increasingly fast; use it indoors",
+    "portuguese": "\\nVocê já lançou SCP-018. Use seu armamento auxiliar para arremessá-la\\nDica: esta bola quica cada vez mais rápido; use-a em ambientes fechados",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 198,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T097": {
+    "english": "\\nSCP-018 equipped in the ordnance slot. Use your ordnance to throw it\\nTips: This ball bounces increasingly fast; use it indoors",
+    "portuguese": "\\nSCP-018 equipada no espaço de armamento auxiliar. Use seu armamento auxiliar para arremessá-la\\nDica: esta bola quica cada vez mais rápido; use-a em ambientes fechados",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/killstreak/sh_apply.gnut",
+        "line": 201,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T098": {
+    "english": "Shield broken\\n0/",
+    "portuguese": "Escudo destruído\\n0/",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/_pilotshield.gnut",
+        "line": 84,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T099": {
+    "english": "Shield hit\\n",
+    "portuguese": "Escudo atingido\\n",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/_pilotshield.gnut",
+        "line": 101,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T100": {
+    "english": "Press Attack to cancel",
+    "portuguese": "Pressione Atacar para cancelar",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/_pilotshield.gnut",
+        "line": 224,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T101": {
+    "english": "Release key to cancel",
+    "portuguese": "Solte o botão para cancelar",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/_pilotshield.gnut",
+        "line": 224,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T102": {
+    "english": "\\nYou can also hold the Boost button (default: C) to quickly use a battery",
+    "portuguese": "\\nVocê também pode segurar o botão de impulso (padrão: C) para usar rapidamente uma bateria",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/_pilotshield.gnut",
+        "line": 227,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T103": {
+    "english": "Waiting for animation to finish\\n",
+    "portuguese": "Aguardando o fim da animação\\n",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/_pilotshield.gnut",
+        "line": 239,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/_pilotshield.gnut",
+        "line": 257,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T104": {
+    "english": "Retrieving battery\\n",
+    "portuguese": "Retirando a bateria\\n",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/_pilotshield.gnut",
+        "line": 243,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T105": {
+    "english": "Using battery  ",
+    "portuguese": "Usando bateria  ",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/_pilotshield.gnut",
+        "line": 271,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T106": {
+    "english": "Shield restored\\n",
+    "portuguese": "Escudo restaurado\\n",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/_pilotshield.gnut",
+        "line": 284,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T107": {
+    "english": "Enhanced Titan",
+    "portuguese": "Titã Aprimorado",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/_titanchange.gnut",
+        "line": 70,
+        "mode": "english-fallback"
+      }
+    ]
+  },
+  "T108": {
+    "english": "Auto-Titan",
+    "portuguese": "Titã Automático",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/_titanchange.gnut",
+        "line": 72,
+        "mode": "english-fallback"
+      }
+    ]
+  },
+  "T109": {
+    "english": " - Reactor leak",
+    "portuguese": " - Vazamento no reator",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/_titanchange.gnut",
+        "line": 74,
+        "mode": "english-fallback"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/_titanchange.gnut",
+        "line": 79,
+        "mode": "english-fallback"
+      }
+    ]
+  },
+  "T110": {
+    "english": "Brute 4",
+    "portuguese": "Brute 4",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/_titanchange.gnut",
+        "line": 116,
+        "mode": "english-fallback"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 213,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 279,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T111": {
+    "english": "Expedition",
+    "portuguese": "Expedição",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/_titanchange.gnut",
+        "line": 143,
+        "mode": "english-fallback"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 150,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 221,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 287,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T112": {
+    "english": "Bison",
+    "portuguese": "Bisão",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/_titanchange.gnut",
+        "line": 181,
+        "mode": "english-fallback"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 211,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 277,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T113": {
+    "english": "Archon",
+    "portuguese": "Arconte",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/_titanchange.gnut",
+        "line": 210,
+        "mode": "english-fallback"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 209,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 275,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T114": {
+    "english": "Ranger",
+    "portuguese": "Patrulheiro",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/_titanchange.gnut",
+        "line": 241,
+        "mode": "english-fallback"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 215,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 281,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T115": {
+    "english": "Atlas",
+    "portuguese": "Atlas",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/_titanchange.gnut",
+        "line": 271,
+        "mode": "english-fallback"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 217,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 283,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T116": {
+    "english": "Kraken",
+    "portuguese": "Kraken",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/_titanchange.gnut",
+        "line": 303,
+        "mode": "english-fallback"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 219,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 285,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T117": {
+    "english": "Monarch",
+    "portuguese": "Monarch",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/_titanchange.gnut",
+        "line": 335,
+        "mode": "english-fallback"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 152,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 235,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 273,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T118": {
+    "english": "Ion",
+    "portuguese": "Ion",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/_titanchange.gnut",
+        "line": 344,
+        "mode": "english-fallback"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 223,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 261,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T119": {
+    "english": "Scorch",
+    "portuguese": "Scorch",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/_titanchange.gnut",
+        "line": 348,
+        "mode": "english-fallback"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 225,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 263,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T120": {
+    "english": "Northstar",
+    "portuguese": "Northstar",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/_titanchange.gnut",
+        "line": 353,
+        "mode": "english-fallback"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 227,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 265,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T121": {
+    "english": "Ronin",
+    "portuguese": "Ronin",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/_titanchange.gnut",
+        "line": 357,
+        "mode": "english-fallback"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 229,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 267,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T122": {
+    "english": "Tone",
+    "portuguese": "Tone",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/_titanchange.gnut",
+        "line": 363,
+        "mode": "english-fallback"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 231,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 269,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T123": {
+    "english": "Legion",
+    "portuguese": "Legion",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/_titanchange.gnut",
+        "line": 367,
+        "mode": "english-fallback"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 233,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 271,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T124": {
+    "english": "Menu",
+    "portuguese": "Menu",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 74,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T125": {
+    "english": "Press Titan Utility (default: G) to open",
+    "portuguese": "Pressione a habilidade auxiliar do Titã (padrão: G) para abrir",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 74,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T126": {
+    "english": "Shield",
+    "portuguese": "Escudo",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 103,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 111,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T127": {
+    "english": "Hold Boost (default: C) to use a battery",
+    "portuguese": "Segure Impulso (padrão: C) para usar uma bateria",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 103,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T128": {
+    "english": "Shield damaged; find a battery",
+    "portuguese": "Escudo danificado; encontre uma bateria",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 111,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T129": {
+    "english": "Current Titan",
+    "portuguese": "Titã atual",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 145,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T130": {
+    "english": " (replaced)",
+    "portuguese": " (substituído)",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 147,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 302,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T131": {
+    "english": ": ",
+    "portuguese": ": ",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 148,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 303,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T132": {
+    "english": "Disable the \\\"Frontier Monarch\\\" skin",
+    "portuguese": "Desative a aparência \\\"Monarch da Fronteira\\\"",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 151,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T133": {
+    "english": "Equip the \\\"Frontier Monarch\\\" skin",
+    "portuguese": "Equipe a aparência \\\"Monarch da Fronteira\\\"",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 153,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T134": {
+    "english": "Disable Prime skin",
+    "portuguese": "Desative a aparência Prime",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 155,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T135": {
+    "english": "Equip Prime skin",
+    "portuguese": "Equipe a aparência Prime",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 157,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T136": {
+    "english": " to enable ",
+    "portuguese": " para ativar ",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 159,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 310,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T137": {
+    "english": "Original Titan",
+    "portuguese": "Titã original",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 161,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T138": {
+    "english": "Custom Titan",
+    "portuguese": "Titã personalizado",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 163,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T139": {
+    "english": "\\nIon additional changes: \\n1. Fixed a bug allowing Ion to fire Laser Shot with insufficient energy after throwing a Tripwire.\\n2. Fixed abnormal Ion primary weapon damage.",
+    "portuguese": "\\nAlterações adicionais de Ion: \\n1. Corrigido um erro que permitia disparar o laser sem energia suficiente após lançar o fio de armadilha.\\n2. Corrigido dano anormal na arma principal de Ion.",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 176,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T140": {
+    "english": "\\nScorch additional changes: \\nFlame Core damage slightly reduced.",
+    "portuguese": "\\nAlterações adicionais de Scorch: \\nDano do Núcleo de Chamas ligeiramente reduzido.",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 178,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T141": {
+    "english": "\\nNorthstar has no additional changes.",
+    "portuguese": "\\nNorthstar não tem alterações adicionais.",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 180,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T142": {
+    "english": "\\nRonin additional changes: \\n1. Fixed the fast Sword Block bug.\\n2. Each swing during Sword Core subtracts 3 seconds from its remaining time.\\n3. Sword Block damage reduction slightly decreased.\\n4. With \\\"Highlander\\\" equipped, each swing during Sword Core subtracts only 2 seconds.",
+    "portuguese": "\\nAlterações adicionais de Ronin: \\n1. Corrigido o erro de bloqueio rápido com a espada.\\n2. Cada golpe durante o Núcleo de Espada desconta 3 segundos do tempo restante.\\n3. Redução de dano do bloqueio com espada ligeiramente diminuída.\\n4. Com \\\"Highlander\\\" equipado, cada golpe durante o Núcleo de Espada desconta apenas 2 segundos.",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 182,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T143": {
+    "english": "\\nTone has no additional changes.",
+    "portuguese": "\\nTone não tem alterações adicionais.",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 184,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T144": {
+    "english": "\\nLegion additional changes:\\n1. Fixed a bug that allowed Power Shot to be stored.",
+    "portuguese": "\\nAlterações adicionais de Legion:\\n1. Corrigido o erro que permitia armazenar o Disparo Poderoso.",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 186,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T145": {
+    "english": "\\nMonarch additional changes: \\n1. With \\\"Survival of the Fittest\\\" equipped: doomed health increases to two bars.\\n2. With \\\"Shield Amplifier\\\" equipped: Energy Siphon shields are doubled, including for allies.\\n3. Monarch can upgrade to level nine, first gaining your chosen three upgrades, then the remaining upgrades.\\n4. Maelstrom electric smoke and the XO16 are slightly weakened.",
+    "portuguese": "\\nAlterações adicionais de Monarch: \\n1. Com \\\"Sobrevivência do Mais Forte\\\" equipado, a vida no estado condenado aumenta para duas barras.\\n2. Com \\\"Amplificador de Escudo\\\" equipado, o Sifão de Energia dobra o escudo, inclusive para aliados.\\n3. Monarch pode evoluir até o nível nove, primeiro com as três evoluções selecionadas e depois com as restantes.\\n4. A fumaça elétrica de Maelstrom e o XO16 foram ligeiramente enfraquecidos.",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 188,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T146": {
+    "english": "\\nArchon - long-range precision Titan: \\nLeft slot: Passive Vortex Shield\\nMiddle slot: Electromagnetic Trap\\nRight slot: Plasma Burst\\nPrimary: Arc Cannon\\nCore: Magnetic Storm Core",
+    "portuguese": "\\nArconte - Titã de precisão a longa distância: \\nEspaço esquerdo: Escudo de Vórtice passivo\\nEspaço central: Armadilha eletromagnética\\nEspaço direito: Explosão de plasma\\nArma principal: Canhão de arco\\nNúcleo: Núcleo de tempestade magnética",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 190,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T147": {
+    "english": "\\nBison - close-range burst Titan:\\nLeft slot: Following Shield\\nMiddle slot: Bison Charge\\nRight slot: Tractor Field\\nPrimary: Bison Fists\\nCore: Ground Slam Core",
+    "portuguese": "\\nBisão - Titã de dano explosivo a curta distância:\\nEspaço esquerdo: Escudo seguidor\\nEspaço central: Investida do Bisão\\nEspaço direito: Campo de tração\\nArma principal: Punhos do Bisão\\nNúcleo: Núcleo de impacto sísmico",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 192,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T148": {
+    "english": "\\nBrute 4 - mobile control Titan: \\nLeft slot: Tractor Shield\\nMiddle slot: Viper Thrusters\\nRight slot: Gravity Node\\nPrimary: Quad Rockets\\nCore: Gravity Core",
+    "portuguese": "\\nBrute 4 - Titã móvel de controle: \\nEspaço esquerdo: Escudo de tração\\nEspaço central: Propulsores Viper\\nEspaço direito: Nó gravitacional\\nArma principal: Foguetes quádruplos\\nNúcleo: Núcleo gravitacional",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 194,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T149": {
+    "english": "\\nRanger - mobile burst Titan: \\nLeft slot: Rapid Sword Block\\nMiddle slot: Arc Field\\nRight slot: Synchronized Warheads\\nPrimary: Triple Grenades\\nCore: Dash Core",
+    "portuguese": "\\nPatrulheiro - Titã móvel de dano explosivo: \\nEspaço esquerdo: Bloqueio rápido com espada\\nEspaço central: Campo de arco\\nEspaço direito: Ogivas sincronizadas\\nArma principal: Granadas triplas\\nNúcleo: Núcleo de avanço",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 196,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T150": {
+    "english": "\\nAtlas - all-range burst Titan: \\nLeft slot: Rainbow Shield\\nMiddle slot: Coil Overload\\nRight slot: Marking Beam\\nPrimary: 40cm Cannon\\nCore: Damage Core",
+    "portuguese": "\\nAtlas - Titã de dano explosivo a qualquer distância: \\nEspaço esquerdo: Escudo arco-íris\\nEspaço central: Sobrecarga da bobina\\nEspaço direito: Raio marcador\\nArma principal: Canhão de 40 cm\\nNúcleo: Núcleo de dano",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 198,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T151": {
+    "english": "\\nKraken - close-range tank Titan: \\nLeft slot: Dome Shield\\nMiddle slot: Throwable Enhanced Electric Smoke\\nRight slot: Ball Lightning\\nPrimary: Dragon's Breath Shotgun\\nCore: Shield Core",
+    "portuguese": "\\nKraken - Titã resistente a curta distância: \\nEspaço esquerdo: Escudo de cúpula\\nEspaço central: Fumaça elétrica reforçada arremessável\\nEspaço direito: Relâmpago esférico\\nArma principal: Escopeta Sopro de Dragão\\nNúcleo: Núcleo de escudo",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 200,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T152": {
+    "english": "\\nExpedition - anti-light-unit Titan: \\nLeft slot: Vortex Shield\\nMiddle slot: Electric Smoke\\nRight slot: Multi-Target Missiles\\nPrimary: XO16\\nCore: Burst Core",
+    "portuguese": "\\nExpedição - Titã contra unidades leves: \\nEspaço esquerdo: Escudo de vórtice\\nEspaço central: Fumaça elétrica\\nEspaço direito: Mísseis de alvos múltiplos\\nArma principal: XO16\\nNúcleo: Núcleo explosivo",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 202,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T153": {
+    "english": "Current Pilot ability",
+    "portuguese": "Habilidade atual do Piloto",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 300,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T154": {
+    "english": "Select male Pilot",
+    "portuguese": "Selecione um Piloto masculino",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 306,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T155": {
+    "english": "Select female Pilot",
+    "portuguese": "Selecione uma Piloto feminina",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 308,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T156": {
+    "english": "Original ability",
+    "portuguese": "Habilidade original",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 312,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T157": {
+    "english": "Custom ability",
+    "portuguese": "Habilidade personalizada",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 314,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T158": {
+    "english": "Zipline Gun",
+    "portuguese": "Arma de tirolesa",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 328,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 394,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T159": {
+    "english": "Portal",
+    "portuguese": "Portal",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 330,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 396,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T160": {
+    "english": "Cloak Field",
+    "portuguese": "Campo de camuflagem",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 332,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 398,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T161": {
+    "english": "Wrecking Ball",
+    "portuguese": "Bola destruidora",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 334,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 400,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T162": {
+    "english": "Gravity Lift",
+    "portuguese": "Elevador gravitacional",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 336,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 402,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T163": {
+    "english": "Holo Shift",
+    "portuguese": "Translocação holográfica",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 338,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 404,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T164": {
+    "english": "Smoke Trap",
+    "portuguese": "Armadilha de fumaça",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 340,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 406,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T165": {
+    "english": "Grapple",
+    "portuguese": "Gancho",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 342,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 380,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T166": {
+    "english": "Phase",
+    "portuguese": "Fase",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 344,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 382,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T167": {
+    "english": "Cloak",
+    "portuguese": "Camuflagem",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 346,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 384,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T168": {
+    "english": "Stim",
+    "portuguese": "Estimulante",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 348,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 386,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T169": {
+    "english": "Pulse Blade",
+    "portuguese": "Lâmina de pulso",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 350,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 388,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T170": {
+    "english": "Holo Pilot",
+    "portuguese": "Piloto holográfico",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 352,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 390,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T171": {
+    "english": "A-Wall",
+    "portuguese": "Parede A",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 354,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/modify/loadout_tips.gnut",
+        "line": 392,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T172": {
+    "english": "Holo phase anchor destroyed",
+    "portuguese": "Âncora de fase holográfica destruída",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify_weapons/mp_ability_holoshift.gnut",
+        "line": 93,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T173": {
+    "english": "Use the ability again to phase teleport\\nHolo phase anchor online",
+    "portuguese": "Use a habilidade novamente para teletransportar em fase\\nÂncora de fase holográfica ativa",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify_weapons/mp_ability_holoshift.gnut",
+        "line": 100,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T174": {
+    "english": "Failed to activate; charge refunded",
+    "portuguese": "Falha ao ativar; carga restaurada",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify_weapons/mp_ability_wraith_portal.gnut",
+        "line": 100,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T175": {
+    "english": "\\nHold Fire to finish placement",
+    "portuguese": "\\nSegure Disparar para finalizar a colocação",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify_weapons/mp_ability_wraith_portal.gnut",
+        "line": 253,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T176": {
+    "english": "Too close; placement canceled",
+    "portuguese": "Muito perto; colocação cancelada",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify_weapons/mp_ability_wraith_portal.gnut",
+        "line": 319,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T177": {
+    "english": "Zipline deployment failed; charge refunded",
+    "portuguese": "Falha ao instalar a tirolesa; carga restaurada",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify_weapons/mp_ability_zipline_gun.gnut",
+        "line": 126,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T178": {
+    "english": "\\nHold Aim to cancel",
+    "portuguese": "\\nSegure Mirar para cancelar",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify_weapons/mp_ability_zipline_gun.gnut",
+        "line": 259,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T179": {
+    "english": "Hold Fire to place",
+    "portuguese": "Segure Disparar para colocar",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify_weapons/mp_ability_zipline_gun.gnut",
+        "line": 263,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T180": {
+    "english": "Cannot place",
+    "portuguese": "Não é possível colocar",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify_weapons/mp_ability_zipline_gun.gnut",
+        "line": 282,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T181": {
+    "english": ": must stand on the ground",
+    "portuguese": ": é necessário estar no chão",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify_weapons/mp_ability_zipline_gun.gnut",
+        "line": 285,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T182": {
+    "english": ": position too close",
+    "portuguese": ": posição muito próxima",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify_weapons/mp_ability_zipline_gun.gnut",
+        "line": 287,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T183": {
+    "english": ": position too far",
+    "portuguese": ": posição muito distante",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/modify_weapons/mp_ability_zipline_gun.gnut",
+        "line": 289,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T184": {
+    "english": "You cannot give a marked battery to a friendly Titan",
+    "portuguese": "Você não pode dar uma bateria marcada a um Titã aliado",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/rodeo/_rodeo_titan.gnut",
+        "line": 3556,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T185": {
+    "english": "Shoot the battery compartment to quickly doom the enemy Titan",
+    "portuguese": "Atire no compartimento da bateria para condenar rapidamente o Titã inimigo",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/rodeo/_rodeo_titan.gnut",
+        "line": 3757,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T186": {
+    "english": "Tap Use (default: \\\"E\\\") to give a battery",
+    "portuguese": "Toque em Usar (padrão: \\\"E\\\") para fornecer uma bateria",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/rodeo/_rodeo_titan.gnut",
+        "line": 3762,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T187": {
+    "english": "Tap Use (default: \\\"E\\\") to give a battery",
+    "portuguese": "Toque em Usar (padrão: \\\"E\\\") para fornecer uma bateria",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/rodeo/_rodeo_titan.gnut",
+        "line": 3778,
+        "mode": "comment"
+      }
+    ]
+  },
+  "T188": {
+    "english": "Shoot the battery compartment to quickly doom the enemy Titan",
+    "portuguese": "Atire no compartimento da bateria para condenar rapidamente o Titã inimigo",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/rodeo/_rodeo_titan.gnut",
+        "line": 3778,
+        "mode": "comment"
+      }
+    ]
+  },
+  "T189": {
+    "english": "If you find any BUG (or suspect one)\\nPlease report it! This is really important!\\nContact: QQ group 150381961",
+    "portuguese": "Se encontrar algum BUG (ou suspeitar de um)\\nRelate-o! Isso é muito importante!\\nContato: grupo QQ 150381961",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcp_loadedinits.gnut",
+        "line": 8,
+        "mode": "comment"
+      }
+    ]
+  },
+  "T190": {
+    "english": "Kicked for idling too long when the server was nearly full",
+    "portuguese": "Expulso por inatividade prolongada quando o servidor estava quase lotado",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcp_loadedinits.gnut",
+        "line": 60,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T191": {
+    "english": "Kicked for idling too long",
+    "portuguese": "Expulso por inatividade prolongada",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/anti_afk.nut",
+        "line": 10,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T192": {
+    "english": "!!!! Please do not idle !!!!",
+    "portuguese": "!!!! Evite ficar inativo !!!!",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/anti_afk.nut",
+        "line": 68,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T193": {
+    "english": "Teabagging",
+    "portuguese": "Abaixamento repetido",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/anti_insult.nut",
+        "line": 14,
+        "mode": "english-fallback"
+      }
+    ]
+  },
+  "T194": {
+    "english": "Next map: ",
+    "portuguese": "Próximo mapa: ",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/random_map.nut",
+        "line": 66,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T195": {
+    "english": "Black Water Canal",
+    "portuguese": "Canal de Águas Negras",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/random_map.nut",
+        "line": 92,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T196": {
+    "english": "Angel City",
+    "portuguese": "Angel City",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/random_map.nut",
+        "line": 94,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T197": {
+    "english": "Drydock",
+    "portuguese": "Doca Seca",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/random_map.nut",
+        "line": 96,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T198": {
+    "english": "Eden",
+    "portuguese": "Éden",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/random_map.nut",
+        "line": 98,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T199": {
+    "english": "Colony",
+    "portuguese": "Colônia",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/random_map.nut",
+        "line": 100,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T200": {
+    "english": "Relic",
+    "portuguese": "Relíquia",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/random_map.nut",
+        "line": 102,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T201": {
+    "english": "Boomtown",
+    "portuguese": "Boomtown",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/random_map.nut",
+        "line": 104,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T202": {
+    "english": "Exoplanet",
+    "portuguese": "Exoplaneta",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/random_map.nut",
+        "line": 106,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T203": {
+    "english": "Glitch",
+    "portuguese": "Falha",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/random_map.nut",
+        "line": 108,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T204": {
+    "english": "Homestead",
+    "portuguese": "Propriedade",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/random_map.nut",
+        "line": 110,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T205": {
+    "english": "War Games",
+    "portuguese": "Jogos de Guerra",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/random_map.nut",
+        "line": 112,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T206": {
+    "english": "Forwardbase Kodai",
+    "portuguese": "Base Avançada Kodai",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/random_map.nut",
+        "line": 114,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T207": {
+    "english": "Complex",
+    "portuguese": "Complexo",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/random_map.nut",
+        "line": 116,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T208": {
+    "english": "Rise",
+    "portuguese": "Ascensão",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/random_map.nut",
+        "line": 118,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T209": {
+    "english": "Crash Site",
+    "portuguese": "Local da Queda",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/random_map.nut",
+        "line": 120,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T210": {
+    "english": "Teams are unbalanced. Type !switch to switch teams.",
+    "portuguese": "As equipes estão desequilibradas. Digite !switch para trocar de equipe.",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/teamshuffle.nut",
+        "line": 63,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/teamshuffle.nut",
+        "line": 172,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T211": {
+    "english": "Team switching is unavailable on this map",
+    "portuguese": "Não é possível trocar de equipe neste mapa",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/teamshuffle.nut",
+        "line": 78,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T212": {
+    "english": "You cannot switch teams while respawning as a Titan",
+    "portuguese": "Não é possível trocar de equipe enquanto renasce como Titã",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/teamshuffle.nut",
+        "line": 84,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T213": {
+    "english": "You cannot switch teams while attached to a parent entity",
+    "portuguese": "Não é possível trocar de equipe enquanto estiver preso a outra entidade",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/teamshuffle.nut",
+        "line": 90,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T214": {
+    "english": "Not enough players to switch teams",
+    "portuguese": "Não há jogadores suficientes para trocar de equipe",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/teamshuffle.nut",
+        "line": 96,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T215": {
+    "english": "Teams are balanced; you cannot switch teams",
+    "portuguese": "As equipes estão equilibradas; não é possível trocar de equipe",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/teamshuffle.nut",
+        "line": 103,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T216": {
+    "english": "Warning! Switching teams now may display incorrect allies/enemies on the HUD scoreboard (not the Tab scoreboard). Type the command again to force the switch.",
+    "portuguese": "Atenção! Trocar de equipe agora pode exibir aliados e inimigos incorretamente no placar do HUD (não afeta o placar da tecla Tab). Digite o comando novamente para forçar a troca.",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/teamshuffle.nut",
+        "line": 114,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T217": {
+    "english": "Team switched",
+    "portuguese": "Equipe trocada",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/teamshuffle.nut",
+        "line": 122,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T218": {
+    "english": "Team switched; this death will not reset your killstreak",
+    "portuguese": "Equipe trocada; esta morte não reiniciará sua sequência de abates",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/teamshuffle.nut",
+        "line": 126,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T219": {
+    "english": "You have been reassigned due to unbalanced teams",
+    "portuguese": "Você foi realocado devido ao desequilíbrio das equipes",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/teamshuffle.nut",
+        "line": 287,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T220": {
+    "english": "\\x1b[31mA vote to skip this match already exists!",
+    "portuguese": "\\x1b[31mJá existe uma votação para pular esta partida!",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/vote_skipmatch.nut",
+        "line": 43,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T221": {
+    "english": "\\x1b[94mSkip this match?",
+    "portuguese": "\\x1b[94mPular esta partida?",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/vote_skipmatch.nut",
+        "line": 54,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/vote_skipmatch.nut",
+        "line": 74,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T222": {
+    "english": "\\x1b[33mTip: you started a vote but have not voted. Use the command to vote once.",
+    "portuguese": "\\x1b[33mDica: você iniciou uma votação, mas ainda não votou. Use o comando para votar uma vez.",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/vote_skipmatch.nut",
+        "line": 58,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T223": {
+    "english": "System",
+    "portuguese": "Sistema",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/vote_skipmatch.nut",
+        "line": 81,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T224": {
+    "english": " \\x1b[32mstarted a vote! Vote name: \\x1b[36m",
+    "portuguese": " \\x1b[32miniciou uma votação! Nome da votação: \\x1b[36m",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/vote_skipmatch.nut",
+        "line": 85,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T225": {
+    "english": "\\x1b[32mType \\x1b[36m!sy \\x1b[32mto vote Yes\\nType \\x1b[36m!sn \\x1b[32mto vote No",
+    "portuguese": "\\x1b[32mDigite \\x1b[36m!sy \\x1b[32mpara votar Sim\\nDigite \\x1b[36m!sn \\x1b[32mpara votar Não",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/vote_skipmatch.nut",
+        "line": 87,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T226": {
+    "english": "\\n\\x1b[32mCurrent tally for \\x1b[36m",
+    "portuguese": "\\n\\x1b[32mContagem atual de \\x1b[36m",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/vote_skipmatch.nut",
+        "line": 94,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/vote_skipmatch.nut",
+        "line": 142,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 228,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 244,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T227": {
+    "english": "\\x1b[32m:\\n\\x1b[36mYes ",
+    "portuguese": "\\x1b[32m:\\n\\x1b[36mSim ",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/vote_skipmatch.nut",
+        "line": 94,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/vote_skipmatch.nut",
+        "line": 142,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 228,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 244,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T228": {
+    "english": " No",
+    "portuguese": " Não",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/vote_skipmatch.nut",
+        "line": 94,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/vote_skipmatch.nut",
+        "line": 142,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 228,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 244,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T229": {
+    "english": "\\x1b[33mVoting has ended! Result: ",
+    "portuguese": "\\x1b[33mA votação terminou! Resultado: ",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/vote_skipmatch.nut",
+        "line": 95,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 245,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T230": {
+    "english": "\\x1b[36mTie; treated as a No majority",
+    "portuguese": "\\x1b[36mEmpate; considerado maioria de votos Não",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/vote_skipmatch.nut",
+        "line": 100,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T231": {
+    "english": "\\x1b[36mYes majority",
+    "portuguese": "\\x1b[36mMaioria de votos Sim",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/vote_skipmatch.nut",
+        "line": 103,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 251,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T232": {
+    "english": ", but the required minimum Yes votes was not reached; treated as a No majority",
+    "portuguese": ", mas não atingiu o mínimo de votos Sim; considerado maioria de votos Não",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/vote_skipmatch.nut",
+        "line": 105,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T233": {
+    "english": "\\x1b[36mNo majority",
+    "portuguese": "\\x1b[36mMaioria de votos Não",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/vote_skipmatch.nut",
+        "line": 111,
+        "mode": "runtime-via-display"
+      },
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 253,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T234": {
+    "english": "\\x1b[31mInvalid voting option; check capitalization!",
+    "portuguese": "\\x1b[31mOpção de voto inválida; verifique maiúsculas e minúsculas!",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/vote_skipmatch.nut",
+        "line": 124,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 106,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 217,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T235": {
+    "english": "\\x1b[31mYou have already voted!",
+    "portuguese": "\\x1b[31mVocê já votou!",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/vote_skipmatch.nut",
+        "line": 131,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 212,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T236": {
+    "english": "\\x1b[32mType \\x1b[36m!sy \\x1b[32mto vote Yes\\nType \\x1b[36m!sn \\x1b[32mto vote No\\n\\x1b[35mNote: failure to vote counts as abstention. Vote No if you do not want to skip the match.",
+    "portuguese": "\\x1b[32mDigite \\x1b[36m!sy \\x1b[32mpara votar Sim\\nDigite \\x1b[36m!sn \\x1b[32mpara votar Não\\n\\x1b[35mAtenção: não votar conta como abstenção. Vote Não se não deseja pular a partida.",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/vote_skipmatch.nut",
+        "line": 150,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T237": {
+    "english": "\\x1b[32mResult: \\x1b[36mThis match continues normally\\n\\x1b[35mTo start another skip vote, type \\x1b[36m!skip \\x1b[35mto start voting",
+    "portuguese": "\\x1b[32mResultado: \\x1b[36mEsta partida continua normalmente\\n\\x1b[35mPara iniciar outra votação para pular, digite \\x1b[36m!skip \\x1b[35mpara começar a votação",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/vote_skipmatch.nut",
+        "line": 159,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T238": {
+    "english": "\\x1b[38;5;196m================\\n\\x1b[32mResult: \\x1b[31mThis match will be skipped!\\n\\x1b[38;5;196m================",
+    "portuguese": "\\x1b[38;5;196m================\\n\\x1b[32mResultado: \\x1b[31mEsta partida será pulada!\\n\\x1b[38;5;196m================",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/feat/vote_skipmatch.nut",
+        "line": 164,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T239": {
+    "english": "New vote",
+    "portuguese": "Nova votação",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 50,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T240": {
+    "english": "No active vote",
+    "portuguese": "Nenhuma votação ativa",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 74,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T241": {
+    "english": "\\x1b[31mMissing command arguments!",
+    "portuguese": "\\x1b[31mArgumentos do comando ausentes!",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 92,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T242": {
+    "english": "\\x1b[31mInvalid vote ID",
+    "portuguese": "\\x1b[31mID de votação inválido",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 100,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 112,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T243": {
+    "english": "\\x1b[31mNo active vote",
+    "portuguese": "\\x1b[31mNenhuma votação ativa",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 123,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T244": {
+    "english": "\\x1b[92m==== Active votes ====",
+    "portuguese": "\\x1b[92m==== Votações ativas ====",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 127,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T245": {
+    "english": "\\x1b[32mVote ID: \\x1b[92m",
+    "portuguese": "\\x1b[32mID da votação: \\x1b[92m",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 130,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T246": {
+    "english": "\\x1b[32m | Vote description: \\x1b[92m",
+    "portuguese": "\\x1b[32m | Descrição da votação: \\x1b[92m",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 130,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T247": {
+    "english": "\\x1b[32mType \\x1b[36m!vote VOTE_ID y \\x1b[32mto vote Yes\\nType \\x1b[36m!vote VOTE_ID n \\x1b[32mto vote No",
+    "portuguese": "\\x1b[32mDigite \\x1b[36m!vote ID_DA_VOTACAO y \\x1b[32mpara votar Sim\\nDigite \\x1b[36m!vote ID_DA_VOTACAO n \\x1b[32mpara votar Não",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 132,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T248": {
+    "english": "\\n\\x1b[32mA new vote: \\x1b[36m",
+    "portuguese": "\\n\\x1b[32mUma nova votação: \\x1b[36m",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 203,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T249": {
+    "english": "\\x1b[32m has been published",
+    "portuguese": "\\x1b[32m foi publicada",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 203,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T250": {
+    "english": "\\x1b[32mType \\x1b[36m!vote ",
+    "portuguese": "\\x1b[32mDigite \\x1b[36m!vote ",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 205,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 236,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T251": {
+    "english": " y \\x1b[32mto vote Yes\\nType \\x1b[36m!vote ",
+    "portuguese": " y \\x1b[32mpara votar Sim\\nDigite \\x1b[36m!vote ",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 205,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 236,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T252": {
+    "english": " n \\x1b[32mto vote No",
+    "portuguese": " n \\x1b[32mpara votar Não",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 205,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 236,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T253": {
+    "english": "\\x1b[36mTie; treated as a No majority",
+    "portuguese": "\\x1b[36mEmpate; considerado maioria de votos Não",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/tcputil/lib/votecommand.gnut",
+        "line": 249,
+        "mode": "runtime-via-display"
+      }
+    ]
+  },
+  "T254": {
+    "english": "Nuclear Ejection",
+    "portuguese": "Ejeção nuclear",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/titan/sh_titan.gnut",
+        "line": 79,
+        "mode": "english-fallback"
+      }
+    ]
+  },
+  "T255": {
+    "english": "Orbital Strike",
+    "portuguese": "Ataque orbital",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/titan/sh_titan.gnut",
+        "line": 80,
+        "mode": "english-fallback"
+      }
+    ]
+  },
+  "T256": {
+    "english": "Tractor Shield",
+    "portuguese": "Escudo de tração",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/weapons/mp_titanability_particle_wall.nut",
+        "line": 25,
+        "mode": "english-fallback"
+      }
+    ]
+  },
+  "T257": {
+    "english": "Gravity Field",
+    "portuguese": "Campo gravitacional",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/weapons/mp_titanability_sonar_pulse.nut",
+        "line": 20,
+        "mode": "english-fallback"
+      },
+      {
+        "file": "mod/scripts/vscripts/weapons/mp_titanability_sonar_pulse.nut",
+        "line": 21,
+        "mode": "english-fallback"
+      }
+    ]
+  },
+  "T258": {
+    "english": "Gravity Core",
+    "portuguese": "Núcleo gravitacional",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/weapons/mp_titancore_lasercannon.nut",
+        "line": 42,
+        "mode": "english-fallback"
+      },
+      {
+        "file": "mod/scripts/vscripts/weapons/mp_titancore_lasercannon.nut",
+        "line": 43,
+        "mode": "english-fallback"
+      }
+    ]
+  },
+  "T259": {
+    "english": "Plasma Burst",
+    "portuguese": "Explosão de plasma",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/weapons/mp_titanweapon_dumbfire_rockets.nut",
+        "line": 17,
+        "mode": "english-fallback"
+      }
+    ]
+  },
+  "T260": {
+    "english": "Ball Lightning",
+    "portuguese": "Relâmpago esférico",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/weapons/mp_titanweapon_dumbfire_rockets.nut",
+        "line": 20,
+        "mode": "english-fallback"
+      }
+    ]
+  },
+  "T261": {
+    "english": "Marked by Atlas",
+    "portuguese": "Marcado por Atlas",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/weapons/mp_titanweapon_laser_lite.nut",
+        "line": 126,
+        "mode": "runtime"
+      },
+      {
+        "file": "mod/scripts/vscripts/weapons/mp_titanweapon_laser_lite.nut",
+        "line": 128,
+        "mode": "runtime"
+      }
+    ]
+  },
+  "T262": {
+    "english": "Dragon's Breath",
+    "portuguese": "Sopro de Dragão",
+    "locations": [
+      {
+        "file": "mod/scripts/vscripts/weapons/mp_titanweapon_meteor.nut",
+        "line": 83,
+        "mode": "english-fallback"
+      }
+    ]
+  }
+}

@@ -2,78 +2,78 @@ global function LoadedInits_Init
 
 void function LoadedInits_Init()
 {
-	// 随机换图
+	// EN: Random map rotation. | PT-BR: Rotação aleatória de mapas.
 	RandomMap_Init()
-	// 设置对局结束时显示在换图提示下方的文字
-	// ShowCustomTextOnPostmatch( "如果你发现了任何BUG（或者疑似）\n一定要积极的反馈给我！这真的很重要！\n联系方式: QQ群150381961" )
+	// EN: Text below the map-change prompt at the end of a match. | PT-BR: Texto abaixo do aviso de troca de mapa no fim da partida.
+	// ShowCustomTextOnPostmatch( "If you find any BUG (or suspect one)\nPlease report it! This is really important!\nContact: QQ group 150381961" )
 
-	// 开局时会有一个投票，投票成功会跳过此对局
+	// EN: At match start, a vote allows the match to be skipped if it passes. | PT-BR: No início da partida, uma votação permite pulá-la se for aprovada.
 	Vote_SkipMatch_Init()
 
-	// 50%概率夜间模式
+	// EN: 50% chance of night mode. | PT-BR: 50% de chance de modo noturno.
 	if( RandomInt( 2 ) == 0 )
 		NightSky_Init()
 
-	// 是否允许武器掉落（北极星自带函数）
+	// EN: Allow weapon drops (built-in Northstar function). | PT-BR: Permitir armas no chão (função integrada do Northstar).
 	SetWeaponDropsEnabled( false )
 
-	// 客制化泰坦
+	// EN: Custom Titans. | PT-BR: Titãs personalizados.
 	TitanChange_Init()
 	
-	// 客制化铁驭
+	// EN: Custom Pilots. | PT-BR: Pilotos personalizados.
 	PilotChange_Init()
 	
-	// 泰坦配装提示
+	// EN: Titan loadout tips. | PT-BR: Dicas de equipamento dos Titãs.
 	TitanLoadoutTips_Init()
-	// 铁驭配装提示
+	// EN: Pilot loadout tips. | PT-BR: Dicas de equipamento dos Pilotos.
 	PilotLoadoutTips_Init()
-	// 常用功能提示
+	// EN: General feature tips. | PT-BR: Dicas de funcionalidades gerais.
 	UtilTips_Init()
 
-	// 连杀系统
+	// EN: Killstreak system. | PT-BR: Sistema de sequências de abates.
 	KillStreak_Init()
-	// 连杀空投
+	// EN: Killstreak airdrop. | PT-BR: Lançamento aéreo de recompensas.
 	KillStreakAirDrop_Init()
 
-	// Apex like 铁驭护盾
+	// EN: Apex-like Pilot shields. | PT-BR: Escudos dos Pilotos no estilo Apex.
 	PilotShield_Init()
 
-	// 打乱队伍
+	// EN: Shuffle teams. | PT-BR: Embaralhar equipes.
 	TeamShuffle_Init()
 
-	// 使用此函数关闭一代训牛术
+	// EN: Use this function to disable Titanfall 1 rodeo. | PT-BR: Use esta função para desativar o rodeio do Titanfall 1.
 	//ClassicRodeo_SetEnabled( false )
-	// 使用此函数来关闭更好的重生点选点
+	// EN: Use this function to disable improved respawn point selection. | PT-BR: Use esta função para desativar a seleção aprimorada de pontos de ressurgimento.
 	//SetBetterRespawnPointEnable( false )
 
-	// 反挂机
+	// EN: Anti-AFK. | PT-BR: Anti-AFK.
 	AntiAFK_Init()
-	// 服务器当前在线人数达到多少人才开始踢出挂机玩家
+	// EN: Minimum number of online players before kicking idle players. | PT-BR: Número mínimo de jogadores online para começar a expulsar jogadores inativos.
 	AntiAFK_SetKickNeededPlayer( GetCurrentPlaylistVarInt( "max_players", 0 ) - 1 )
-	// 反挂机忽略的玩家的uid
+	// EN: Player UIDs exempt from Anti-AFK. | PT-BR: UIDs de jogadores isentos do Anti-AFK.
 	AntiAFK_SetIgnorePlayers( [ "1012451615950" ] )
-	// 警告阈值
+	// EN: Warning threshold. | PT-BR: Limiar de aviso.
 	AntiAFK_SetKickWarningTime( 60 )
-	// 踢出阈值
+	// EN: Kick threshold. | PT-BR: Limiar de expulsão.
 	AntiAFK_SetKickTime( 120 )
-	// 给已踢出玩家的为什么会被踢出的提示
-	AntiAFK_SetKickNotice( "因为在服务器接近人满时依旧长时间挂机而被踢出" )
+	// EN: Kick notice explaining why the player was kicked. | PT-BR: Aviso que explica por que o jogador foi expulso.
+	AntiAFK_SetKickNotice( "Kicked for idling too long when the server was nearly full" )
 
-	// 反蹲起
+	// EN: Anti-teabagging. | PT-BR: Anti-teabagging.
 	//AntiInsult_Init()
 
-	// 禁止手柄辅助瞄准
+	// EN: Disable controller aim assist. | PT-BR: Desativar assistência de mira do controle.
 	DisableAimAssist_Init()
 
-	// 炫彩聊天文字
+	// EN: Colored chat text. | PT-BR: Texto colorido do bate-papo.
 	ColorfulChat_Init()
 
-	// 如果服务器无人则自动重启服务器
+	// EN: Restart the server automatically when empty. | PT-BR: Reiniciar automaticamente o servidor quando estiver vazio.
 	AutoShutdown_Init()
 
-	// 设置聊天栏指令不区分大小写
+	// EN: Make chat commands case-insensitive. | PT-BR: Tornar os comandos de bate-papo indiferentes a maiúsculas e minúsculas.
 	SetChatCommandShouldCaseInsensitive( false )
 
-	// DEV: 跟踪泰坦使用频次和记录各泰坦的kd
+	// EN: DEV: Track Titan usage frequency and K/D by Titan. | PT-BR: DEV: Registra a frequência de uso e a relação abates/mortes por Titã.
 	//DevTrackUsage_Init()
 }

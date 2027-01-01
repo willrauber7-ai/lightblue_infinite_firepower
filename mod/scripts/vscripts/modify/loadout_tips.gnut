@@ -71,7 +71,7 @@ void function KillStreakTips( entity player, table<string,string> rui_list )
 		if( rui_list[ "ks" ] == "1" )
 			return
 
-		RUIQueue_NSEditStatusMessageOnPlayer( player, "菜單", "按 泰坦輔助技能鍵（默認G）打開", "ks" )
+		RUIQueue_NSEditStatusMessageOnPlayer( player, LB_IFP_Translate( player, "Menu", "Menu" ), LB_IFP_Translate( player, "Press Titan Utility (default: G) to open", "Pressione a habilidade auxiliar do Titã (padrão: G) para abrir" ), "ks" )
 		rui_list[ "ks" ] <- "1"
 	}
 	else
@@ -100,7 +100,7 @@ void function ShieldTips( entity player, table<string,string> rui_list )
 			if( rui_list[ "shp" ] == "1" )
 				return
 
-			RUIQueue_NSEditStatusMessageOnPlayer( player, "護盾", "按住 強化鍵（默認C）使用電池", "shp" )
+			RUIQueue_NSEditStatusMessageOnPlayer( player, LB_IFP_Translate( player, "Shield", "Escudo" ), LB_IFP_Translate( player, "Hold Boost (default: C) to use a battery", "Segure Impulso (padrão: C) para usar uma bateria" ), "shp" )
 			rui_list[ "shp" ] <- "1"
 		}
 		else
@@ -108,7 +108,7 @@ void function ShieldTips( entity player, table<string,string> rui_list )
 			if( rui_list[ "shp" ] == "0" )
 				return
 			
-			RUIQueue_NSEditStatusMessageOnPlayer( player, "護盾", "護盾受損, 尋找電池", "shp" )
+			RUIQueue_NSEditStatusMessageOnPlayer( player, LB_IFP_Translate( player, "Shield", "Escudo" ), LB_IFP_Translate( player, "Shield damaged; find a battery", "Escudo danificado; encontre uma bateria" ), "shp" )
 			rui_list[ "shp" ] <- "0"
 		}
 	}
@@ -142,97 +142,97 @@ void function OnTitanfall( entity titan )
 	if( player.s.lastTitanLoadout == GetTitanName( titan ) )
 		return
 	player.s.lastTitanLoadout = GetTitanName( titan )
-	tips += "当前泰坦"
+	tips += LB_IFP_Translate( player, "Current Titan", "Titã atual" )
 	if( IsCustomTitan( titan ) )
-		tips += "被替换"
-	tips += "为: "+ GetTitanName( titan ) +"\n"
+		tips += LB_IFP_Translate( player, " (replaced)", " (substituído)" )
+	tips += LB_IFP_Translate( player, ": ", ": " )+ LB_IFP_LocalizedName( player, GetTitanName( titan ) ) +"\n"
 
-	if( GetTitanName( titan ) == "遠征" )
-		tips += "关闭\"帝王边境\"皮肤"
-	else if( GetTitanName( titan ) == "帝王" )
-		tips += "携带\"帝王边境\"皮肤"
+	if( GetTitanName( titan ) == "Expedition" )
+		tips += LB_IFP_Translate( player, "Disable the \"Frontier Monarch\" skin", "Desative a aparência \"Monarch da Fronteira\"" )
+	else if( GetTitanName( titan ) == "Monarch" )
+		tips += LB_IFP_Translate( player, "Equip the \"Frontier Monarch\" skin", "Equipe a aparência \"Monarch da Fronteira\"" )
 	else if( IsCustomTitan( titan ) )
-		tips += "关闭至尊涂装"
+		tips += LB_IFP_Translate( player, "Disable Prime skin", "Desative a aparência Prime" )
 	else
-		tips += "携带至尊涂装"
+		tips += LB_IFP_Translate( player, "Equip Prime skin", "Equipe a aparência Prime" )
 
-	tips += "以启用"
+	tips += LB_IFP_Translate( player, " to enable ", " para ativar " )
 	if( IsCustomTitan( titan ) )
-		tips += "原版泰坦"
+		tips += LB_IFP_Translate( player, "Original Titan", "Titã original" )
 	else
-		tips += "客制化泰坦"
-	tips += ": "+ GetSwitchedTitanName( titan )
+		tips += LB_IFP_Translate( player, "Custom Titan", "Titã personalizado" )
+	tips += ": "+ LB_IFP_LocalizedName( player, GetSwitchedTitanName( titan ) )
 
 
 	tips += "\n\n\n\n\n\n\n"
-	tips += AdditionTitanTips( titan )
+	tips += AdditionTitanTips( titan, player )
 
 	SendHudMessageWithPriority( player, 91, tips, -1, 0.3, < 200, 200, 225 >, < 0.2, 8.0, 1.0 > )
 }
 
-string function AdditionTitanTips( entity titan )
+string function AdditionTitanTips( entity titan, entity player )
 {
 	if( titan.GetModelName() == $"models/titans/medium/titan_medium_ajax.mdl" )
-		return "\n離子 的额外改动: \n1.修复了离子可以扔出拌线后在能量不足的情况下依旧使用镭射炮的bug\n2.修复了离子主武器伤害异常的问题"
+		return LB_IFP_Translate( player, "\nIon additional changes: \n1. Fixed a bug allowing Ion to fire Laser Shot with insufficient energy after throwing a Tripwire.\n2. Fixed abnormal Ion primary weapon damage.", "\nAlterações adicionais de Ion: \n1. Corrigido um erro que permitia disparar o laser sem energia suficiente após lançar o fio de armadilha.\n2. Corrigido dano anormal na arma principal de Ion." )
 	if( titan.GetModelName() == $"models/titans/heavy/titan_heavy_ogre.mdl" )
-		return "\n烈焰 的额外改动: \n火焰核心伤害略微削弱"
+		return LB_IFP_Translate( player, "\nScorch additional changes: \nFlame Core damage slightly reduced.", "\nAlterações adicionais de Scorch: \nDano do Núcleo de Chamas ligeiramente reduzido." )
 	if( titan.GetModelName() == $"models/titans/light/titan_light_raptor.mdl" )
-		return "\n北極星 没有额外改动"
+		return LB_IFP_Translate( player, "\nNorthstar has no additional changes.", "\nNorthstar não tem alterações adicionais." )
 	if( titan.GetModelName() == $"models/titans/light/titan_light_locust.mdl" )
-		return "\n浪人 的额外改动: \n1.修复了浪人快速剑封的BUG\n2.浪人核心核心期间每挥剑一次减少3秒核心剩余时间\n3.浪人剑封可以格挡的伤害小幅降低\n4.装备\"高地战士\"核心期间每挥剑一次只减少2秒剩余时间"
+		return LB_IFP_Translate( player, "\nRonin additional changes: \n1. Fixed the fast Sword Block bug.\n2. Each swing during Sword Core subtracts 3 seconds from its remaining time.\n3. Sword Block damage reduction slightly decreased.\n4. With \"Highlander\" equipped, each swing during Sword Core subtracts only 2 seconds.", "\nAlterações adicionais de Ronin: \n1. Corrigido o erro de bloqueio rápido com a espada.\n2. Cada golpe durante o Núcleo de Espada desconta 3 segundos do tempo restante.\n3. Redução de dano do bloqueio com espada ligeiramente diminuída.\n4. Com \"Highlander\" equipado, cada golpe durante o Núcleo de Espada desconta apenas 2 segundos." )
 	if( titan.GetModelName() == $"models/titans/medium/titan_medium_wraith.mdl" )
-		return "\n強力 没有额外改动"
+		return LB_IFP_Translate( player, "\nTone has no additional changes.", "\nTone não tem alterações adicionais." )
 	if( titan.GetModelName() == $"models/titans/heavy/titan_heavy_deadbolt.mdl" )
-		return "\n軍團 的额外改动：\n1.修复了可以保存强大火力的bug"
+		return LB_IFP_Translate( player, "\nLegion additional changes:\n1. Fixed a bug that allowed Power Shot to be stored.", "\nAlterações adicionais de Legion:\n1. Corrigido o erro que permitia armazenar o Disparo Poderoso." )
 	if( titan.GetModelName() == $"models/titans/medium/titan_medium_vanguard.mdl" && ( titan.GetCamo() != -1 || titan.GetSkin() != 3 ) )
-		return "\n帝王 的额外改动: \n1.装备\"逝者生存\": 毁减血量提升到两格血\n2.装备\"防护罩放大器\": 能量吸收防护罩增大两倍，包括给队友\n3.帝王可以升级到九级，顺序为先升级你选择的三个升级，随后补充缺失升级\n4.轻微削弱涡旋电烟和XO16"
+		return LB_IFP_Translate( player, "\nMonarch additional changes: \n1. With \"Survival of the Fittest\" equipped: doomed health increases to two bars.\n2. With \"Shield Amplifier\" equipped: Energy Siphon shields are doubled, including for allies.\n3. Monarch can upgrade to level nine, first gaining your chosen three upgrades, then the remaining upgrades.\n4. Maelstrom electric smoke and the XO16 are slightly weakened.", "\nAlterações adicionais de Monarch: \n1. Com \"Sobrevivência do Mais Forte\" equipado, a vida no estado condenado aumenta para duas barras.\n2. Com \"Amplificador de Escudo\" equipado, o Sifão de Energia dobra o escudo, inclusive para aliados.\n3. Monarch pode evoluir até o nível nove, primeiro com as três evoluções selecionadas e depois com as restantes.\n4. A fumaça elétrica de Maelstrom e o XO16 foram ligeiramente enfraquecidos." )
 	if( titan.GetModelName() == $"models/titans/medium/titan_medium_ion_prime.mdl" )
-		return "\n執政官 - 远距阻击型泰坦: \n左栏位：被动式涡旋防护罩\n中栏位：电磁陷阱\n右栏位：电浆爆破弹\n主武器：电弧机炮\n核心： 磁暴核心"
+		return LB_IFP_Translate( player, "\nArchon - long-range precision Titan: \nLeft slot: Passive Vortex Shield\nMiddle slot: Electromagnetic Trap\nRight slot: Plasma Burst\nPrimary: Arc Cannon\nCore: Magnetic Storm Core", "\nArconte - Titã de precisão a longa distância: \nEspaço esquerdo: Escudo de Vórtice passivo\nEspaço central: Armadilha eletromagnética\nEspaço direito: Explosão de plasma\nArma principal: Canhão de arco\nNúcleo: Núcleo de tempestade magnética" )
 	if( titan.GetModelName() == $"models/titans/heavy/titan_heavy_scorch_prime.mdl" )
-		return "\n野牛 - 近战爆发型泰坦:\n左栏位：跟随护盾\n中栏位：野牛突刺\n右栏位：牵引力场\n主武器：野牛拳\n核心：撼地核心"
+		return LB_IFP_Translate( player, "\nBison - close-range burst Titan:\nLeft slot: Following Shield\nMiddle slot: Bison Charge\nRight slot: Tractor Field\nPrimary: Bison Fists\nCore: Ground Slam Core", "\nBisão - Titã de dano explosivo a curta distância:\nEspaço esquerdo: Escudo seguidor\nEspaço central: Investida do Bisão\nEspaço direito: Campo de tração\nArma principal: Punhos do Bisão\nNúcleo: Núcleo de impacto sísmico" )
 	if( titan.GetModelName() == $"models/titans/light/titan_light_northstar_prime.mdl" )
-		return "\n野獸四號 - 机动控制型泰坦: \n左栏位：牵引护盾\n中栏位：毒蛇推进器\n右栏位：重力节点\n主武器：四段火箭\n核心：重力核心"
+		return LB_IFP_Translate( player, "\nBrute 4 - mobile control Titan: \nLeft slot: Tractor Shield\nMiddle slot: Viper Thrusters\nRight slot: Gravity Node\nPrimary: Quad Rockets\nCore: Gravity Core", "\nBrute 4 - Titã móvel de controle: \nEspaço esquerdo: Escudo de tração\nEspaço central: Propulsores Viper\nEspaço direito: Nó gravitacional\nArma principal: Foguetes quádruplos\nNúcleo: Núcleo gravitacional" )
 	if( titan.GetModelName() == $"models/titans/light/titan_light_ronin_prime.mdl" )
-		return "\n游俠 - 机动爆发型泰坦: \n左栏位：疾速剑封\n中栏位：电弧场\n右栏位：同步弹头\n主武器：三连环榴弹\n核心：冲刺核心"
+		return LB_IFP_Translate( player, "\nRanger - mobile burst Titan: \nLeft slot: Rapid Sword Block\nMiddle slot: Arc Field\nRight slot: Synchronized Warheads\nPrimary: Triple Grenades\nCore: Dash Core", "\nPatrulheiro - Titã móvel de dano explosivo: \nEspaço esquerdo: Bloqueio rápido com espada\nEspaço central: Campo de arco\nEspaço direito: Ogivas sincronizadas\nArma principal: Granadas triplas\nNúcleo: Núcleo de avanço" )
 	if( titan.GetModelName() == $"models/titans/medium/titan_medium_tone_prime.mdl" )
-		return "\n天圖 - 全距爆发型泰坦: \n左栏位：彩虹护罩\n中栏位：线圈重载\n右栏位：标记射线\n主武器：40cm机炮\n核心：破坏核心"
+		return LB_IFP_Translate( player, "\nAtlas - all-range burst Titan: \nLeft slot: Rainbow Shield\nMiddle slot: Coil Overload\nRight slot: Marking Beam\nPrimary: 40cm Cannon\nCore: Damage Core", "\nAtlas - Titã de dano explosivo a qualquer distância: \nEspaço esquerdo: Escudo arco-íris\nEspaço central: Sobrecarga da bobina\nEspaço direito: Raio marcador\nArma principal: Canhão de 40 cm\nNúcleo: Núcleo de dano" )
 	if( titan.GetModelName() == $"models/titans/heavy/titan_heavy_legion_prime.mdl" )
-		return "\n巨妖 - 近距肉盾型泰坦: \n左栏位：穹顶护盾\n中栏位：投掷型强化电子烟幕\n右栏位：球状闪电\n主武器：龙息霰弹枪\n核心：护盾核心"
+		return LB_IFP_Translate( player, "\nKraken - close-range tank Titan: \nLeft slot: Dome Shield\nMiddle slot: Throwable Enhanced Electric Smoke\nRight slot: Ball Lightning\nPrimary: Dragon's Breath Shotgun\nCore: Shield Core", "\nKraken - Titã resistente a curta distância: \nEspaço esquerdo: Escudo de cúpula\nEspaço central: Fumaça elétrica reforçada arremessável\nEspaço direito: Relâmpago esférico\nArma principal: Escopeta Sopro de Dragão\nNúcleo: Núcleo de escudo" )
 	if( titan.GetModelName() == $"models/titans/medium/titan_medium_vanguard.mdl" && titan.GetCamo() == -1 && titan.GetSkin() == 3 )
-		return "\n遠征 - 反轻单位型泰坦: \n左栏位：涡旋防护罩\n中栏位：电子烟幕\n右栏位：多目标飞弹\n主武器：XO16\n核心：爆发核心"
+		return LB_IFP_Translate( player, "\nExpedition - anti-light-unit Titan: \nLeft slot: Vortex Shield\nMiddle slot: Electric Smoke\nRight slot: Multi-Target Missiles\nPrimary: XO16\nCore: Burst Core", "\nExpedição - Titã contra unidades leves: \nEspaço esquerdo: Escudo de vórtice\nEspaço central: Fumaça elétrica\nEspaço direito: Mísseis de alvos múltiplos\nArma principal: XO16\nNúcleo: Núcleo explosivo" )
 	unreachable
 }
 
 string function GetTitanName( entity titan )
 {
 	if( titan.GetModelName() == $"models/titans/medium/titan_medium_ion_prime.mdl" )
-		return "執政官"
+		return "Archon"
 	if( titan.GetModelName() == $"models/titans/heavy/titan_heavy_scorch_prime.mdl" )
-		return "野牛"
+		return "Bison"
 	if( titan.GetModelName() == $"models/titans/light/titan_light_northstar_prime.mdl" )
-		return "野獸四號"
+		return "Brute 4"
 	if( titan.GetModelName() == $"models/titans/light/titan_light_ronin_prime.mdl" )
-		return "游俠"
+		return "Ranger"
 	if( titan.GetModelName() == $"models/titans/medium/titan_medium_tone_prime.mdl" )
-		return "天圖"
+		return "Atlas"
 	if( titan.GetModelName() == $"models/titans/heavy/titan_heavy_legion_prime.mdl" )
-		return "巨妖"
+		return "Kraken"
 	if( titan.GetModelName() == $"models/titans/medium/titan_medium_vanguard.mdl" && titan.GetCamo() == -1 && titan.GetSkin() == 3 )
-		return "遠征"
+		return "Expedition"
 	if( titan.GetModelName() == $"models/titans/medium/titan_medium_ajax.mdl" )
-		return "離子"
+		return "Ion"
 	if( titan.GetModelName() == $"models/titans/heavy/titan_heavy_ogre.mdl" )
-		return "烈焰"
+		return "Scorch"
 	if( titan.GetModelName() == $"models/titans/light/titan_light_raptor.mdl" )
-		return "北極星"
+		return "Northstar"
 	if( titan.GetModelName() == $"models/titans/light/titan_light_locust.mdl" )
-		return "浪人"
+		return "Ronin"
 	if( titan.GetModelName() == $"models/titans/medium/titan_medium_wraith.mdl" )
-		return "強力"
+		return "Tone"
 	if( titan.GetModelName() == $"models/titans/heavy/titan_heavy_deadbolt.mdl" )
-		return "軍團"
+		return "Legion"
 	if( titan.GetModelName() == $"models/titans/medium/titan_medium_vanguard.mdl" && ( titan.GetCamo() != -1 || titan.GetSkin() != 3 ) )
-		return "帝王"
+		return "Monarch"
 	unreachable
 }
 
@@ -258,33 +258,33 @@ bool function IsCustomTitan( entity titan )
 string function GetSwitchedTitanName( entity titan )
 {
 	if( titan.GetModelName() == $"models/titans/medium/titan_medium_ion_prime.mdl" )
-		return "離子"
+		return "Ion"
 	if( titan.GetModelName() == $"models/titans/heavy/titan_heavy_scorch_prime.mdl" )
-		return "烈焰"
+		return "Scorch"
 	if( titan.GetModelName() == $"models/titans/light/titan_light_northstar_prime.mdl" )
-		return "北極星"
+		return "Northstar"
 	if( titan.GetModelName() == $"models/titans/light/titan_light_ronin_prime.mdl" )
-		return "浪人"
+		return "Ronin"
 	if( titan.GetModelName() == $"models/titans/medium/titan_medium_tone_prime.mdl" )
-		return "強力"
+		return "Tone"
 	if( titan.GetModelName() == $"models/titans/heavy/titan_heavy_legion_prime.mdl" )
-		return "軍團"
+		return "Legion"
 	if( titan.GetModelName() == $"models/titans/medium/titan_medium_vanguard.mdl" && titan.GetCamo() == -1 && titan.GetSkin() == 3 )
-		return "帝王"
+		return "Monarch"
 	if( titan.GetModelName() == $"models/titans/medium/titan_medium_ajax.mdl" )
-		return "執政官"
+		return "Archon"
 	if( titan.GetModelName() == $"models/titans/heavy/titan_heavy_ogre.mdl" )
-		return "野牛"
+		return "Bison"
 	if( titan.GetModelName() == $"models/titans/light/titan_light_raptor.mdl" )
-		return "野獸四號"
+		return "Brute 4"
 	if( titan.GetModelName() == $"models/titans/light/titan_light_locust.mdl" )
-		return "游俠"
+		return "Ranger"
 	if( titan.GetModelName() == $"models/titans/medium/titan_medium_wraith.mdl" )
-		return "天圖"
+		return "Atlas"
 	if( titan.GetModelName() == $"models/titans/heavy/titan_heavy_deadbolt.mdl" )
-		return "巨妖"
+		return "Kraken"
 	if( titan.GetModelName() == $"models/titans/medium/titan_medium_vanguard.mdl" && ( titan.GetCamo() != -1 || titan.GetSkin() != 3 ) )
-		return "遠征"
+		return "Expedition"
 	unreachable
 }
 
@@ -297,22 +297,22 @@ void function OnPlayerRespawned_PilotLoadoutTips( entity player )
 	if( player.s.lastPilotLoadout == GetCustomPilotSkillName( modelName ) )
 		return
 	player.s.lastPilotLoadout = GetCustomPilotSkillName( modelName )
-	tips += "当前铁驭技能"
+	tips += LB_IFP_Translate( player, "Current Pilot ability", "Habilidade atual do Piloto" )
 	if( IsCustomPilotSkill( modelName ) )
-		tips += "被替换"
-	tips += "为: "+ GetCustomPilotSkillName( modelName ) +"\n"
+		tips += LB_IFP_Translate( player, " (replaced)", " (substituído)" )
+	tips += LB_IFP_Translate( player, ": ", ": " )+ LB_IFP_LocalizedName( player, GetCustomPilotSkillName( modelName ) ) +"\n"
 
 	if( IsCustomPilotSkill( modelName ) )
-		tips += "选用男性铁驭"
+		tips += LB_IFP_Translate( player, "Select male Pilot", "Selecione um Piloto masculino" )
 	else
-		tips += "选用女性铁驭"
+		tips += LB_IFP_Translate( player, "Select female Pilot", "Selecione uma Piloto feminina" )
 
-	tips += "以启用"
+	tips += LB_IFP_Translate( player, " to enable ", " para ativar " )
 	if( IsCustomPilotSkill( modelName ) )
-		tips += "原版技能"
+		tips += LB_IFP_Translate( player, "Original ability", "Habilidade original" )
 	else
-		tips += "客制化技能"
-	tips += ": "+ GetSwitchedCustomPilotSkillName( modelName )
+		tips += LB_IFP_Translate( player, "Custom ability", "Habilidade personalizada" )
+	tips += ": "+ LB_IFP_LocalizedName( player, GetSwitchedCustomPilotSkillName( modelName ) )
 
 	SendHudMessageWithPriority( player, 91, tips, -1, 0.3, < 200, 200, 225 >, < 0.2, 8.0, 1.0 > )
 }
@@ -325,33 +325,33 @@ void function OnPlayerGetsNewPilotLoadout( entity player, PilotLoadoutDef loadou
 string function GetCustomPilotSkillName( asset modelName )
 {
 	if( modelName == $"models/humans/pilots/pilot_medium_geist_f.mdl" )
-		return "滑索枪"
+		return "Zipline Gun"
 	if( modelName == $"models/humans/pilots/pilot_light_ged_f.mdl" )
-		return "传送门"
+		return "Portal"
 	if( modelName == $"models/humans/pilots/pilot_heavy_drex_f.mdl" )
-		return "隐身力场"
+		return "Cloak Field"
 	if( modelName == $"models/humans/pilots/pilot_light_jester_f.mdl" )
-		return "破坏球"
+		return "Wrecking Ball"
 	if( modelName == $"models/humans/pilots/pilot_medium_reaper_f.mdl" )
-		return "重力电梯"
+		return "Gravity Lift"
 	if( modelName == $"models/humans/pilots/pilot_medium_stalker_f.mdl" )
-		return "幻影转移"
+		return "Holo Shift"
 	if( modelName == $"models/humans/pilots/pilot_heavy_roog_f.mdl" )
-		return "烟雾陷阱"
+		return "Smoke Trap"
 	if( modelName == $"models/humans/pilots/pilot_medium_geist_m.mdl" )
-		return "钩爪"
+		return "Grapple"
 	if( modelName == $"models/humans/pilots/pilot_light_ged_m.mdl" )
-		return "相位"
+		return "Phase"
 	if( modelName == $"models/humans/pilots/pilot_heavy_drex_m.mdl" )
-		return "隐身"
+		return "Cloak"
 	if( modelName == $"models/humans/pilots/pilot_light_jester_m.mdl" )
-		return "激素"
+		return "Stim"
 	if( modelName == $"models/humans/pilots/pilot_medium_reaper_m.mdl" )
-		return "脉冲刀"
+		return "Pulse Blade"
 	if( modelName == $"models/humans/pilots/pilot_medium_stalker_m.mdl" )
-		return "幻影"
+		return "Holo Pilot"
 	if( modelName == $"models/humans/pilots/pilot_heavy_roog_m.mdl" )
-		return "A盾"
+		return "A-Wall"
 	unreachable
 }
 
@@ -377,32 +377,32 @@ bool function IsCustomPilotSkill( asset modelName )
 string function GetSwitchedCustomPilotSkillName( asset modelName )
 {
 	if( modelName == $"models/humans/pilots/pilot_medium_geist_f.mdl" )
-		return "钩爪"
+		return "Grapple"
 	if( modelName == $"models/humans/pilots/pilot_light_ged_f.mdl" )
-		return "相位"
+		return "Phase"
 	if( modelName == $"models/humans/pilots/pilot_heavy_drex_f.mdl" )
-		return "隐身"
+		return "Cloak"
 	if( modelName == $"models/humans/pilots/pilot_light_jester_f.mdl" )
-		return "激素"
+		return "Stim"
 	if( modelName == $"models/humans/pilots/pilot_medium_reaper_f.mdl" )
-		return "脉冲刀"
+		return "Pulse Blade"
 	if( modelName == $"models/humans/pilots/pilot_medium_stalker_f.mdl" )
-		return "幻影"
+		return "Holo Pilot"
 	if( modelName == $"models/humans/pilots/pilot_heavy_roog_f.mdl" )
-		return "A盾"
+		return "A-Wall"
 	if( modelName == $"models/humans/pilots/pilot_medium_geist_m.mdl" )
-		return "滑索枪"
+		return "Zipline Gun"
 	if( modelName == $"models/humans/pilots/pilot_light_ged_m.mdl" )
-		return "传送门"
+		return "Portal"
 	if( modelName == $"models/humans/pilots/pilot_heavy_drex_m.mdl" )
-		return "隐身力场"
+		return "Cloak Field"
 	if( modelName == $"models/humans/pilots/pilot_light_jester_m.mdl" )
-		return "破坏球"
+		return "Wrecking Ball"
 	if( modelName == $"models/humans/pilots/pilot_medium_reaper_m.mdl" )
-		return "重力电梯"
+		return "Gravity Lift"
 	if( modelName == $"models/humans/pilots/pilot_medium_stalker_m.mdl" )
-		return "幻影转移"
+		return "Holo Shift"
 	if( modelName == $"models/humans/pilots/pilot_heavy_roog_m.mdl" )
-		return "烟雾陷阱"
+		return "Smoke Trap"
 	unreachable
 }

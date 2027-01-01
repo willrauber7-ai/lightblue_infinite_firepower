@@ -12,7 +12,7 @@ void function NuclearBomb_Init()
 {
 	RegisterSignal( "NukeStart" )
 	RegisterSignal( "NukeExplode" )
-	RegisterWeaponDamageSource( "mp_weapon_nuclear_bomb", "折疊" )
+	RegisterWeaponDamageSource( "mp_weapon_nuclear_bomb", "Fold" )
 }
 
 void function SetNuclearBombDisable()
@@ -306,13 +306,13 @@ string function GetWarnSysbols( int val, int endVal )
 	return text
 }
 
-void function SendNuclearWarn( string msg )
+void function SendNuclearWarn( string msg, string msgPT = "" )
 {
 	foreach( player in GetPlayerArray() )
 	{
 		if( !IsValid( player ) )
 			continue
-		SendHudMessageWithPriority( player, 90.01, msg, -1, 0.3, < 255, 0, 0 >, < 0, 2, 0 > )
+		SendHudMessageWithPriority( player, 90.01, LB_IFP_Translate( player, msg, msgPT ), -1, 0.3, < 255, 0, 0 >, < 0, 2, 0 > )
 	}
 }
 
@@ -324,23 +324,25 @@ void function NuclearBombThink( entity owner )
 	if( IsValid( owner ) )
 		ownerName = owner.GetPlayerName()
 	else
-		ownerName = "[错误:玩家离线]"
+		ownerName = "[Error: Player offline]"
+
+	string ownerNamePT = IsValid( owner ) ? ownerName : "[Erro: jogador desconectado]"
 
 	for( int i = 0; i < 25; i++ )
 	{
 		PlayFinishBeepSoundToAll()
-		SendNuclearWarn( GetWarnSysbols( i, 24 ) +"\n侦测到来自 "+ ownerName +" 的折叠时空武器打击\n预计到达时间 ETA T-20s\n"+ GetWarnSysbols( i, 24 ) )
+		SendNuclearWarn( GetWarnSysbols( i, 24 ) +"\nDetected "+ ownerName +"'s Fold Weapon strike\nEstimated time of arrival ETA T-20s\n"+ GetWarnSysbols( i, 24 ), GetWarnSysbols( i, 24 ) +"\nDetectado "+ ownerNamePT +": ataque da Arma de Dobra\nTempo estimado de chegada ETA T-20s\n"+ GetWarnSysbols( i, 24 ) )
 		WaitFrame()
 	}
 	wait 0.5
 	SendNuclearWarn( "" )
 	wait 0.3
-	SendNuclearWarn( GetWarnSysbols( 1, 1 ) +"\n侦测到来自 "+ ownerName +" 的折叠时空武器打击\n预计到达时间 ETA T-20s\n"+ GetWarnSysbols( 1, 1 ) )
+	SendNuclearWarn( GetWarnSysbols( 1, 1 ) +"\nDetected "+ ownerName +"'s Fold Weapon strike\nEstimated time of arrival ETA T-20s\n"+ GetWarnSysbols( 1, 1 ), GetWarnSysbols( 1, 1 ) +"\nDetectado "+ ownerNamePT +": ataque da Arma de Dobra\nTempo estimado de chegada ETA T-20s\n"+ GetWarnSysbols( 1, 1 ) )
 	PlayFinishBeepSoundToAll()
 	wait 0.3
 	SendNuclearWarn( "" )
 	wait 0.2
-	SendNuclearWarn( GetWarnSysbols( 1, 1 ) +"\n侦测到来自 "+ ownerName +" 的折叠时空武器打击\n预计到达时间 ETA T-20s\n"+ GetWarnSysbols( 1, 1 ) )
+	SendNuclearWarn( GetWarnSysbols( 1, 1 ) +"\nDetected "+ ownerName +"'s Fold Weapon strike\nEstimated time of arrival ETA T-20s\n"+ GetWarnSysbols( 1, 1 ), GetWarnSysbols( 1, 1 ) +"\nDetectado "+ ownerNamePT +": ataque da Arma de Dobra\nTempo estimado de chegada ETA T-20s\n"+ GetWarnSysbols( 1, 1 ) )
 	PlayFinishBeepSoundToAll()
 	wait 0.8
 
@@ -349,27 +351,27 @@ void function NuclearBombThink( entity owner )
 	{
 		realSec = float( sec ) / 10
 		PlayNukeSound()
-		SendNuclearWarn( GetWarnSysbols( sec, 200 ) +"\n侦测到来自 "+ ownerName +" 的折叠时空武器打击\n预计到达时间 ETA T-"+ realSec +"s\n"+ GetWarnSysbols( sec, 200 ) )
+		SendNuclearWarn( GetWarnSysbols( sec, 200 ) +"\nDetected "+ ownerName +"'s Fold Weapon strike\nEstimated time of arrival ETA T-"+ realSec +"s\n"+ GetWarnSysbols( sec, 200 ), GetWarnSysbols( sec, 200 ) +"\nDetectado "+ ownerNamePT +": ataque da Arma de Dobra\nTempo estimado de chegada ETA T-"+ realSec +"s\n"+ GetWarnSysbols( sec, 200 ) )
 		wait 0.1
 		sec--
 		realSec = float( sec ) / 10
 		PlayNukeSound()
-		SendNuclearWarn( GetWarnSysbols( sec, 200 ) +"\n侦测到来自 "+ ownerName +" 的折叠时空武器打击\n预计到达时间 ETA T-"+ realSec +"s\n"+ GetWarnSysbols( sec, 200 ) )
+		SendNuclearWarn( GetWarnSysbols( sec, 200 ) +"\nDetected "+ ownerName +"'s Fold Weapon strike\nEstimated time of arrival ETA T-"+ realSec +"s\n"+ GetWarnSysbols( sec, 200 ), GetWarnSysbols( sec, 200 ) +"\nDetectado "+ ownerNamePT +": ataque da Arma de Dobra\nTempo estimado de chegada ETA T-"+ realSec +"s\n"+ GetWarnSysbols( sec, 200 ) )
 		wait 0.1
 		sec--
 		realSec = float( sec ) / 10
 		PlayNukeSound()
-		SendNuclearWarn( GetWarnSysbols( sec, 200 ) +"\n侦测到来自 "+ ownerName +" 的折叠时空武器打击\n预计到达时间 ETA T-"+ realSec +"s\n"+ GetWarnSysbols( sec, 200 ) )
+		SendNuclearWarn( GetWarnSysbols( sec, 200 ) +"\nDetected "+ ownerName +"'s Fold Weapon strike\nEstimated time of arrival ETA T-"+ realSec +"s\n"+ GetWarnSysbols( sec, 200 ), GetWarnSysbols( sec, 200 ) +"\nDetectado "+ ownerNamePT +": ataque da Arma de Dobra\nTempo estimado de chegada ETA T-"+ realSec +"s\n"+ GetWarnSysbols( sec, 200 ) )
 		wait 0.1
 		sec--
 		realSec = float( sec ) / 10
 		PlayNukeSound()
-		SendNuclearWarn( "\n侦测到来自 "+ ownerName +" 的折叠时空武器打击\n预计到达时间 ETA T-"+ realSec +"s\n" )
+		SendNuclearWarn( "\nDetected "+ ownerName +"'s Fold Weapon strike\nEstimated time of arrival ETA T-"+ realSec +"s\n", "\nDetectado "+ ownerNamePT +": ataque da Arma de Dobra\nTempo estimado de chegada ETA T-"+ realSec +"s\n" )
 		wait 0.1
 		sec--
 		realSec = float( sec ) / 10
 		PlayNukeSound()
-		SendNuclearWarn( "\n侦测到来自 "+ ownerName +" 的折叠时空武器打击\n预计到达时间 ETA  T-"+ realSec +"s\n" )
+		SendNuclearWarn( "\nDetected "+ ownerName +"'s Fold Weapon strike\nEstimated time of arrival ETA  T-"+ realSec +"s\n", "\nDetectado "+ ownerNamePT +": ataque da Arma de Dobra\nTempo estimado de chegada ETA  T-"+ realSec +"s\n" )
 
 		if( sec == 11 )
 		{

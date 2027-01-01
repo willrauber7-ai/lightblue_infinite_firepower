@@ -17,8 +17,8 @@ const float FD_SONAR_PULSE_DURATION = 10.0
 void function MpTitanWeaponSonarPulse_Init()
 {
 	// gravity node
-	RegisterWeaponDamageSource( "mp_titanweapon_gravity_node", "重力場" )
-	RegisterWeaponDamageSource( "mp_titanweapon_gravity_node_explode", "重力場" )
+	RegisterWeaponDamageSource( "mp_titanweapon_gravity_node", "Gravity Field" )
+	RegisterWeaponDamageSource( "mp_titanweapon_gravity_node_explode", "Gravity Field" )
 	AddDamageCallbackSourceID( eDamageSourceId.mp_titanweapon_gravity_node, GravityNodeOnDamage )
 	AddDamageCallbackSourceID( eDamageSourceId.mp_titanweapon_gravity_node_explode, GravityNodeExplodeOnDamage )
 	RegisterBallLightningDamage( eDamageSourceId.mp_titanweapon_gravity_node )

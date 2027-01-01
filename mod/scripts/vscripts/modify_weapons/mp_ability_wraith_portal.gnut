@@ -97,7 +97,7 @@ var function OnWeaponPrimaryAttack_ability_wraith_portal( entity weapon, WeaponP
 	}
 	else if( !(player in file.playerPlacingPortal) )
 	{
-		SendHudMessageWithPriority( player, 101, "未能正常启动，已回复充能", -1, -0.4, < 255, 100, 100 >, < 0, 2.0, 1.0 >, 92 )
+		SendHudMessageWithPriority( player, 101, LB_IFP_Translate( player, "Failed to activate; charge refunded", "Falha ao ativar; carga restaurada" ), -1, -0.4, < 255, 100, 100 >, < 0, 2.0, 1.0 >, 92 )
 		weapon.SetWeaponPrimaryClipCount( ammoMax )
 	}
 	#endif
@@ -250,7 +250,7 @@ void function PortalStart( entity player, entity weapon )
 				portalPercentage = 0
 			string holsterTypeSuffix = ""
 			if ( forceHolster )
-				holsterTypeSuffix = "\n按住开火以结束放置"
+				holsterTypeSuffix = LB_IFP_Translate( player, "\nHold Fire to finish placement", "\nSegure Disparar para finalizar a colocação" )
 			vector rgb = < 0, 0, 0 >
 			rgb.x = GraphCapped( portalPercentage, 100, 50, 0, 255 )
 			rgb.y = GraphCapped( portalPercentage, 50, 0, 255, 0 )
@@ -316,7 +316,7 @@ void function PortalEnd( entity player, entity weapon, vector startPos, vector s
 		maxPortalLength = PORTAL_MAX_DISTANCE_GRUNT
 	if( portalLeft / maxPortalLength >= PORTAL_CANCEL_PERCENTAGE && !isInfiniteDistance )
 	{
-		SendHudMessageWithPriority( player, 101, "距离过近，已取消放置", -1, -0.4, < 255, 100, 100 >, < 0, 2.0, 1.0 >, 92 )
+		SendHudMessageWithPriority( player, 101, LB_IFP_Translate( player, "Too close; placement canceled", "Muito perto; colocação cancelada" ), -1, -0.4, < 255, 100, 100 >, < 0, 2.0, 1.0 >, 92 )
 		thread DelayedRechargeWeapon( weapon )
 		return
 	}

@@ -123,9 +123,9 @@ void function MarkLaserHudMsgThink( entity target )
 
 	for( ;; )
 	{
-		SendHudMessageWithPriority( target, 91, "被天图标记", -1, -0.4, < 255, 0, 0 >, < 0, 0.2, 0 > )
+		SendHudMessageWithPriority( target, 91, LB_IFP_Translate( target, "Marked by Atlas", "Marcado por Atlas" ), -1, -0.4, < 255, 0, 0 >, < 0, 0.2, 0 > )
 		WaitFrame()
-		SendHudMessageWithPriority( target, 91, "被天图标记", -1, -0.4, < 255, 255, 0 >, < 0, 0.2, 0 > )
+		SendHudMessageWithPriority( target, 91, LB_IFP_Translate( target, "Marked by Atlas", "Marcado por Atlas" ), -1, -0.4, < 255, 255, 0 >, < 0, 0.2, 0 > )
 		WaitFrame()
 	}
 }

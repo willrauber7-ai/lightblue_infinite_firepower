@@ -2,7 +2,7 @@ WeaponData
 {
 	"core_duration"									"8.0"
 
-	Mods	//绝大部分script都来自DB大佬的Super.Mixed.Game
+	Mods	// EN: Most scripts come from DB's Super.Mixed.Game. | PT-BR: A maior parte dos scripts vem do Super.Mixed.Game de DB.
 	{
 		damage_core
 		{

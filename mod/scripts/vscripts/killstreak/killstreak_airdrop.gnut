@@ -44,14 +44,14 @@ void function DropPodSpawnThreaded()
 		foreach( entity player in GetPlayerArray() )
 		{
 			EmitSoundOnEntityOnlyToPlayer( player, player, "Boomtown_RobotArm_90Turn" )
-			RUIQueue_NSSendLargeMessageToPlayer( player, "補給艙運送中! ", "使用補給艙來獲得隨機連殺獎勵！", 7, "rui/callsigns/callsign_69_col" )
+			RUIQueue_NSSendLargeMessageToPlayer( player, LB_IFP_Translate( player, "Care package inbound! ", "Cápsula de suprimentos a caminho! " ), LB_IFP_Translate( player, "Use the care package to receive a random killstreak reward!", "Use a cápsula de suprimentos para receber uma recompensa aleatória por sequência de abates!" ), 7, "rui/callsigns/callsign_69_col" )
 		}
 
 		array< entity > points = SpawnPoints_GetDropPod()
 		points.extend( GetEntArrayByClass_Expensive( "info_spawnpoint_droppod_start" ) ) // add startpoints for fun!
 		entity node = FindBestSpawnForNPCDrop( points )
 
-		ExtraSpawner_SpawnCarePackage( node.GetOrigin(), node.GetAngles(), CarePackage_OnUse, "打開", CARE_PACKAGE_LIFETIME, CARE_PACKAGE_WAITTIME )
+		ExtraSpawner_SpawnCarePackage( node.GetOrigin(), node.GetAngles(), CarePackage_OnUse, "Open", CARE_PACKAGE_LIFETIME, CARE_PACKAGE_WAITTIME )
 
 		svGlobal.levelEnt.WaitSignal( "DropPodUsed" )
 	}
@@ -145,7 +145,7 @@ void function ExtraSpawner_SpawnCarePackage_Threaded( vector pos, vector rot, us
 
 	pod.SetUsable()
 	pod.SetUsableByGroup( "pilot" )
-	pod.SetUsePrompts( "按住 %use% 以" + usePrompt, "按下 %use% 以" + usePrompt )
+	pod.SetUsePrompts( "Hold %use% to " + usePrompt, "Press %use% to " + usePrompt )
 	AddCallback_OnUseEntity( pod, useFunction )
 
 	pod.SetModel( CAREPACKAGE_MODEL )
@@ -177,7 +177,7 @@ function CarePackage_OnUse( pod , player )
 	player.s.OrbitalStrike += orbitalStrike
 	player.s.NukeTitan += nukeTitan
 
-	RUIQueue_NSSendAnnouncementMessageToPlayer( player, "已從補給艙中獲得連殺獎勵", "鐵馭狀態下按 泰坦輔助技能鍵（默認為G） 打開菜單！", < 50, 50, 225 >, 255, 5 )
+	RUIQueue_NSSendAnnouncementMessageToPlayer( player, LB_IFP_Translate( player, "Killstreak reward obtained from the care package", "Recompensa por sequência de abates obtida da cápsula de suprimentos" ), LB_IFP_Translate( player, "While a Pilot, press Titan Utility (default: G) to open the menu!", "Como Piloto, pressione a habilidade auxiliar do Titã (padrão: G) para abrir o menu!" ), < 50, 50, 225 >, 255, 5 )
 
 	svGlobal.levelEnt.Signal( "DropPodUsed" )
 }

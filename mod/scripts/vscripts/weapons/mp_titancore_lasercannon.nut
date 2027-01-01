@@ -39,8 +39,8 @@ void function LaserCannon_Init()
 		AddCallback_OnNPCKilled( LaserCore_OnPlayedOrNPCKilled )//Move to FD game mode script
 	#endif
 
-	RegisterWeaponDamageSource( "mp_titancore_gravity_core", "重力核心" )
-	RegisterWeaponDamageSource( "mp_titancore_gravity_core_explode", "重力核心" )
+	RegisterWeaponDamageSource( "mp_titancore_gravity_core", "Gravity Core" )
+	RegisterWeaponDamageSource( "mp_titancore_gravity_core_explode", "Gravity Core" )
 	AddDamageCallbackSourceID( eDamageSourceId.mp_titancore_gravity_core, GravityCoreOnDamage )
 	AddDamageCallbackSourceID( eDamageSourceId.mp_titancore_gravity_core_explode, GravityCoreExplodeOnDamage )
 	RegisterBallLightningDamage( eDamageSourceId.mp_titancore_gravity_core )

@@ -7,7 +7,7 @@ global function AntiAFK_SetKickNotice
 
 struct{
 	array<string> ignorePlayers = []
-	string kickNotice = "因长时间挂机而被踢出"
+	string kickNotice = "Kicked for idling too long"
 	int kickNeededPlayer = 0
 	int warnTime = 60
 	int kickTime = 90
@@ -65,8 +65,8 @@ void function CheckPlayerMovement( entity player )
 			afkTime = 0
 
 		if( afkTime >= file.warnTime )
-			SendHudMessageWithPriority( player, 95, "!!!!请不要挂机!!!!", -1, 0.3, < 255, 0, 0 >, < 0.0, 0.7, 1 > )
+			SendHudMessageWithPriority( player, 95, LB_IFP_Translate( player, "!!!! Please do not idle !!!!", "!!!! Evite ficar inativo !!!!" ), -1, 0.3, < 255, 0, 0 >, < 0.0, 0.7, 1 > )
 		if( afkTime >= file.kickTime && GetPlayerArray().len() >= file.kickNeededPlayer && !file.ignorePlayers.contains( player.GetUID() ) )
-			NSDisconnectPlayer( player, file.kickNotice )
+			NSDisconnectPlayer( player, LB_IFP_LocalizedName( player, file.kickNotice ) )
 	}
 }
