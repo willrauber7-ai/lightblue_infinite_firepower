@@ -5,7 +5,7 @@
 	"Scripts": [
 		{
 		    "Path": "sh_lb_ifp_locale.gnut",
-		    "RunOn": "( CLIENT || SERVER ) && MP",
+		    "RunOn": "CLIENT || SERVER",
 		    "ClientCallback": { "After": "LB_IFP_Locale_Init" },
 		    "ServerCallback": { "After": "LB_IFP_Locale_Init" }
 		},
